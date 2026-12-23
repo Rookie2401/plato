@@ -1,0 +1,2696 @@
+{
+ "schema": "author-edition-sources@2",
+ "lane": "plato",
+ "readerId": "plato",
+ "author": "Plato",
+ "licence": {
+  "name": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+  "short": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shareAlike": true,
+  "notice": "The Greek transcription is from the Perseus Digital Library’s repository PerseusDL/canonical-greekLit. Its README states: “Unless otherwise indicated, all contents of this repository are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.” The files used here carry no licence statement of their own. This reader’s text files are offered under the same licence, CC BY-SA 4.0. Changes: the transcription’s TEI XML was cut into Stephanus sections for this reader, with the editor’s deletions, supplements and gaps shown as [ ], ⟨ ⟩ and ⟨…⟩. In this reader, 3 places, 2 in Apology, 1 in Charmides: a reading of the transcription was corrected against the printed edition, where the two differed. No word of the other works was changed. Each corrected place is marked in the text and listed under “View sources” with the transcription’s reading, the printed reading, the section, its place in the printed edition and the scan, and in the correction log shipped with this reader (provenance/CORRECTIONS.md). These changes are not endorsed by the Perseus Digital Library.",
+  "file": "data/LICENSE.md",
+  "sha256": "074f1e7416243601643625b0681325d06bf186650edf594f69dc75cd8e188fb6",
+  "attribution": {
+   "text": "Perseus Digital Library, Tufts University",
+   "href": "https://www.perseus.tufts.edu/"
+  }
+ },
+ "status": "Published on 22 December 2026. No work in it has been signed off by a rights reviewer or by a specialist in the text: the rights evidence and the known limits are stated here as they stand.",
+ "transcriptionLicence": "The README of the transcription’s repository, PerseusDL/canonical-greekLit, states: “Unless otherwise indicated, all contents of this repository are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.” The files used here carry no licence statement of their own.",
+ "rights": "The printed edition is John Burnet, Platonis Opera (Oxford, Clarendon Press). The project’s working record holds the publication years the transcription’s headers state (1903, 1905, 1910 and 1915, by work) and the editor’s death in 1928, from a cached catalogue record (the Internet Archive’s creator field). Later printings of the edition carry the publisher’s line “First published 1900” (volume 1), 1903 (volume 3), 1902 (volume 4) and 1907 (volume 5), read on 22 December 2026 from other scanned copies; for volume 2 the year 1901 comes from a bibliography and a catalogue record, not from the publisher’s line, and some library catalogues give other years. So the years in the headers are not all years of first publication. The printing the transcription was made from is not confirmed. This is the project’s own evidence, not legal advice; no lawyer has reviewed it, and whether the printed edition may be used in any particular country has not been decided.",
+ "upstreamRevision": {
+  "commit": "433ae4bf2352f633daf19d93a1e3e7c6cdb2af95",
+  "statement": "A project record of 20 December 2026 gives the 36 files as identical, line endings aside, to those at the repository’s commit 433ae4bf2352. A check of 22 December 2026 found the same: all 36 files equal those at that commit once line endings are made alike. Each file is also identified by its SHA-256. Since then the repository has changed these files; at its head on that day each carries its own statement, “Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license”, which the files used here do not have."
+ },
+ "input": "Each work’s units are the Stephanus sections of the transcription’s TEI XML file named under the work, whose SHA-256 is given. All 8,559 sections were compared, word by word, with a second extraction from the same files made separately: 8,490 agreed, and the other 69 are the 29 opening speaker labels since restored, the 33 sections touched by the 17 speaker labels shown in the following section, the 4 sections with supplement brackets, and the 3 corrected readings, all named under the limits or the corrections. This compares the reader with the transcription, not with the printed edition.",
+ "marks": {
+  "[ ]": "words the editor deletes (shown, not removed)",
+  "⟨ ⟩": "words the editor supplies",
+  "⟨…⟩": "a gap (lacuna) the edition marks",
+  "sic": "the witness reading kept as printed",
+  "corr": "a correction printed by the edition",
+  "print-correction": "a reading corrected from the printed edition, where the transcription differed from it (dashed underline; both readings, the edition and the place are given under the section below)",
+  "foreign": "words the edition marks as another language",
+  "speaker-label": "a speaker’s name printed in the running text (not a word of the text)",
+  "verse-line": "verse quoted inside prose"
+ },
+ "works": [
+  {
+   "workId": "plato-euthyphro-grc",
+   "title": "Euthyphro",
+   "native": "Εὐθύφρων",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg001.perseus-grc1",
+   "bookIds": [
+    "PlEuthyphro"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 1. Oxford: Clarendon Press, 1905 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1905",
+    "volume": "1"
+   },
+   "editionCatalogue": "Burnet, Oxford Classical Texts (1900–1907)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1905 1 Internet Archive",
+   "editionDisagreement": "Not resolved: the header gives the year 1905, the project’s catalogue labels the edition “Burnet, Oxford Classical Texts (1900–1907)”.",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg001.perseus-grc1.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg001.perseus-grc1.xml",
+     "sha256": "18d27747f0ea8c3a43bd6862710db05cb3dbf1e17d8f8f2bda23ee715cf324bd"
+    }
+   ],
+   "source": {
+    "units": 70,
+    "unitsSha256": "991b791ba78b69c2c1c8e7cc008fadbf13e0b8b272bfb38c56e15c4760963614",
+    "counts": {
+     "units": 70,
+     "tokens": 5412,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 232,
+      "del": 7,
+      "verse-line": 2
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-apology-grc",
+   "title": "Apology",
+   "native": "Ἀπολογία Σωκράτους",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg002.perseus-grc2",
+   "bookIds": [
+    "PlApology"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 1. Oxford: Clarendon Press, 1905 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1905",
+    "volume": "1"
+   },
+   "editionCatalogue": "Burnet, Oxford Classical Texts (1900–1907)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1905 1 Internet Archive",
+   "editionDisagreement": "Not resolved: the header gives the year 1905, the project’s catalogue labels the edition “Burnet, Oxford Classical Texts (1900–1907)”.",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg002.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg002.perseus-grc2.xml",
+     "sha256": "2e8f6272407d286443970dc9b9ec469c9fc5a0746f0a28bc61c2fd5e1dd6eb67"
+    }
+   ],
+   "printCorrections": {
+    "count": 2,
+    "log": "provenance/CORRECTIONS.md",
+    "items": [
+     {
+      "id": "pc-206",
+      "section": "28d",
+      "transcription": "ἀρούρης. ὴ αὐτὸν",
+      "printed": "ἀρούρης. μὴ αὐτὸν",
+      "edition": "John Burnet, Oxford Classical Texts (Scriptorum Classicorum Bibliotheca Oxoniensis) (Platonis Opera vol. 1) (Clarendon Press, Oxford, year unknown)",
+      "place": "the printed page that covers Stephanus 28 b-d, line 23 from top of text block (d5, after 'ἄχθος ἀρούρης.’ ')",
+      "readings": "The approval record holds two readings of the page image, which agree.",
+      "scan": "operarecognovitb01platuoft",
+      "scanUrl": "https://archive.org/details/operarecognovitb01platuoft",
+      "image": "n60"
+     },
+     {
+      "id": "pc-207",
+      "section": "18b",
+      "transcription": "ὑστέρους. >ἐμοῦ",
+      "printed": "ὑστέρους. ἐμοῦ",
+      "edition": "John Burnet, Oxford Classical Texts (Scriptorum Classicorum Bibliotheca Oxoniensis) (Platonis Opera vol. 1) (Clarendon Press, Oxford, year unknown)",
+      "place": "the printed page that covers Stephanus 18 b, line 17 from top (b1) ὑστέρους. then ἐμοῦ γὰρ",
+      "readings": "The approval record holds two readings of the page image, which agree.",
+      "scan": "operarecognovitb01platuoft",
+      "scanUrl": "https://archive.org/details/operarecognovitb01platuoft",
+      "image": "n45"
+     }
+    ]
+   },
+   "source": {
+    "units": 125,
+    "unitsSha256": "2b64404ff327c55d0bf36df0e93915317ec3964b638c5ff4036eff2da516c289",
+    "counts": {
+     "units": 125,
+     "tokens": 8750,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "add": 3,
+      "del": 4
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-crito-grc",
+   "title": "Crito",
+   "native": "Κρίτων",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg003.perseus-grc2",
+   "bookIds": [
+    "PlCrito"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 1. Oxford: Clarendon Press, 1905 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1905",
+    "volume": "1"
+   },
+   "editionCatalogue": "Burnet, Oxford Classical Texts (1900–1907)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1905 1 Internet Archive",
+   "editionDisagreement": "Not resolved: the header gives the year 1905, the project’s catalogue labels the edition “Burnet, Oxford Classical Texts (1900–1907)”.",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg003.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg003.perseus-grc2.xml",
+     "sha256": "679b31d5edfdce602d5613a0a17c72b105ebdd5737d3b2003f6ed08ea8f9b3ac"
+    }
+   ],
+   "source": {
+    "units": 59,
+    "unitsSha256": "11db120faefe016aab1c9ce6f52940840fdf922ce62b9fb2567c5b2aa05b04a1",
+    "counts": {
+     "units": 59,
+     "tokens": 4277,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 101,
+      "del": 5,
+      "verse-line": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-phaedo-grc",
+   "title": "Phaedo",
+   "native": "Φαίδων",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg004.perseus-grc2",
+   "bookIds": [
+    "PlPhaedo"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 1. Oxford: Clarendon Press, 1905 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1905",
+    "volume": "1"
+   },
+   "editionCatalogue": "Burnet, Oxford Classical Texts (1900–1907)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1905 1 Internet Archive",
+   "editionDisagreement": "Not resolved: the header gives the year 1905, the project’s catalogue labels the edition “Burnet, Oxford Classical Texts (1900–1907)”.",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg004.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg004.perseus-grc2.xml",
+     "sha256": "784cdbdb9ecc6cc3003162530d7f7ac183ecc493b110566fbabf67f74d44274e"
+    }
+   ],
+   "source": {
+    "units": 303,
+    "unitsSha256": "6a69a72574ae641254c7c30133781fab1fbb1e28191a9f8214cdf478c210ce02",
+    "counts": {
+     "units": 303,
+     "tokens": 22449,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 92,
+      "del": 45,
+      "add": 9,
+      "verse-line": 3,
+      "sic": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-theages-grc",
+   "title": "Theages",
+   "native": "Θεάγης",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "attributionNote": "Thrasyllus, tetralogy V. Modern scholarship: Generally regarded as spurious",
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg017.perseus-grc2",
+   "bookIds": [
+    "PlTheages"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 3. Oxford: Clarendon Press, 1903 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1903",
+    "volume": "3"
+   },
+   "editionCatalogue": "Burnet 1903 (OCT, vol. 3)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1903 3 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg017.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg017.perseus-grc2.xml",
+     "sha256": "0b52bbca7fd5979dd36c906a121ad8d72ecc64031d3d875152b33cef7128ab88"
+    }
+   ],
+   "source": {
+    "units": 50,
+    "unitsSha256": "1ea9805b03de17bcee2147baa647dc9812776d96b1c0f80ac961bbd4b22b7503",
+    "counts": {
+     "units": 50,
+     "tokens": 3604,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 138,
+      "del": 2,
+      "verse-line": 5,
+      "sic": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-lovers-grc",
+   "title": "Lovers",
+   "native": "Ἐρασταί",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "attributionNote": "Thrasyllus, tetralogy IV. Modern scholarship: Generally regarded as spurious",
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg016.perseus-grc2",
+   "bookIds": [
+    "PlLovers"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 2. Oxford: Clarendon Press, 1910 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1910",
+    "volume": "2"
+   },
+   "editionCatalogue": "Burnet 1910 (OCT, vol. 2)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1910 2 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg016.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg016.perseus-grc2.xml",
+     "sha256": "7349d579b3fe3e53e8c3167725ad01937139c6b6d4bee7af97777a70ba734100"
+    }
+   ],
+   "source": {
+    "units": 35,
+    "unitsSha256": "9355943c8fcd1dadc9e9422ead13b9d671538c7ecbe2f57da482f3cc99b34787",
+    "counts": {
+     "units": 35,
+     "tokens": 2393,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "verse-line": 1,
+      "del": 1,
+      "add": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-theaetetus-grc",
+   "title": "Theaetetus",
+   "native": "Θεαίτητος",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg006.perseus-grc2",
+   "bookIds": [
+    "PlTheaetetus"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 1. Oxford: Clarendon Press, 1905 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1905",
+    "volume": "1"
+   },
+   "editionCatalogue": "Burnet 1905 (OCT, vol. 1)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1905 1 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg006.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg006.perseus-grc2.xml",
+     "sha256": "eb7ed432eca34c7ef2ef5aa79ac5ec35bdff329a3ef01e0709fcd152f1e4104a"
+    }
+   ],
+   "source": {
+    "units": 343,
+    "unitsSha256": "d81effe243b546befbdf32d0d701356f54b2707f4789f923327cfafee0a1da82",
+    "counts": {
+     "units": 343,
+     "tokens": 23550,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 1028,
+      "del": 20,
+      "sic": 3,
+      "add": 7,
+      "verse-line": 2
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-sophist-grc",
+   "title": "Sophist",
+   "native": "Σοφιστής",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg007.perseus-grc2",
+   "bookIds": [
+    "PlSophist"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 1. Oxford: Clarendon Press, 1905 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1905",
+    "volume": "1"
+   },
+   "editionCatalogue": "Burnet 1905 (OCT, vol. 1)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1905 1 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg007.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg007.perseus-grc2.xml",
+     "sha256": "e19e01365f3b9f12e956eebd25823f0c82a0b15f50b3ee2b475fd8a5092c0b75"
+    }
+   ],
+   "source": {
+    "units": 262,
+    "unitsSha256": "b41eb9b4c95ef1bef5592dace40c8a4738953971133f344d856e20b98d5bd745",
+    "counts": {
+     "units": 262,
+     "tokens": 17211,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "del": 31,
+      "speaker-label": 1177,
+      "add": 19,
+      "sic": 4,
+      "verse-line": 7
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-euthydemus-grc",
+   "title": "Euthydemus",
+   "native": "Εὐθύδημος",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg021.perseus-grc2",
+   "bookIds": [
+    "PlEuthydemus"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 3. Oxford: Clarendon Press, 1903 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1903",
+    "volume": "3"
+   },
+   "editionCatalogue": "Burnet 1903 (OCT, vol. 3)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1903 3 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg021.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg021.perseus-grc2.xml",
+     "sha256": "67f21ff651012c19247910fa924e47b1ae924232a619dcc7cab245de352cef19"
+    }
+   ],
+   "source": {
+    "units": 182,
+    "unitsSha256": "e5b3f123c6e260a6555a4dcaf02fda7b6db8023f239a0eac149e1d679fa2ca3e",
+    "counts": {
+     "units": 182,
+     "tokens": 12576,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 94,
+      "del": 13,
+      "add": 8
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-protagoras-grc",
+   "title": "Protagoras",
+   "native": "Πρωταγόρας",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg022.perseus-grc2",
+   "bookIds": [
+    "PlProtagoras"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 3. Oxford: Clarendon Press, 1903 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1903",
+    "volume": "3"
+   },
+   "editionCatalogue": "Burnet 1903 (OCT, vol. 3)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1903 3 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg022.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg022.perseus-grc2.xml",
+     "sha256": "8a4fccb72c57f16423d113b9d4bad7b0ce196fb9690292979f5d6467bb742aee"
+    }
+   ],
+   "source": {
+    "units": 265,
+    "unitsSha256": "d55cdd8034484dda071194731922f70f8d8bb112e064b7e0c7b6527304dbaee9",
+    "counts": {
+     "units": 265,
+     "tokens": 17620,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 73,
+      "add": 10,
+      "del": 9,
+      "verse-line": 32,
+      "gap": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-lesser-hippias-grc",
+   "title": "Lesser Hippias",
+   "native": "Ἱππίας ἐλάττων",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg026.perseus-grc2",
+   "bookIds": [
+    "PlLesserHippias"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 3. Oxford: Clarendon Press, 1903 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1903",
+    "volume": "3"
+   },
+   "editionCatalogue": "Burnet 1903 (OCT, vol. 3)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1903 3 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg026.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg026.perseus-grc2.xml",
+     "sha256": "1ec067bd3a77a7c4088ae2b37fe16b5be749c29e8880a92ab5f966db9a8c41d0"
+    }
+   ],
+   "source": {
+    "units": 67,
+    "unitsSha256": "9db8715125fc59c54fb66fb4e40fda3b55f07e8033cb3743639cb05fcf3b207b",
+    "counts": {
+     "units": 67,
+     "tokens": 4417,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 230,
+      "verse-line": 24,
+      "del": 2,
+      "add": 2
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-cratylus-grc",
+   "title": "Cratylus",
+   "native": "Κρατύλος",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg005.perseus-grc2",
+   "bookIds": [
+    "PlCratylus"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 1. Oxford: Clarendon Press, 1905 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1905",
+    "volume": "1"
+   },
+   "editionCatalogue": "Burnet 1905 (OCT, vol. 1)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1905 1 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg005.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg005.perseus-grc2.xml",
+     "sha256": "b6858b1f332e68c93fc022add129acccf5b8352ba39b5db4328a44fa96dc351b"
+    }
+   ],
+   "source": {
+    "units": 286,
+    "unitsSha256": "11df32941eec3a0268c041244188534f35f545c8ab1ebdd837f27c7ab142c6d1",
+    "counts": {
+     "units": 286,
+     "tokens": 19030,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 773,
+      "del": 58,
+      "add": 21,
+      "verse-line": 9,
+      "sic": 2
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-gorgias-grc",
+   "title": "Gorgias",
+   "native": "Γοργίας",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg023.perseus-grc2",
+   "bookIds": [
+    "PlGorgias"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 3. Oxford: Clarendon Press, 1903 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1903",
+    "volume": "3"
+   },
+   "editionCatalogue": "Burnet 1903 (OCT, vol. 3)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1903 3 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg023.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg023.perseus-grc2.xml",
+     "sha256": "b8fb2d48d899134821a3d16f13519b18c68bfd6277aed8490008faff65404e2c"
+    }
+   ],
+   "source": {
+    "units": 404,
+    "unitsSha256": "77f50a314cbf27e06978681626d70fde1b783991d929cb82ba65ca25fe893b97",
+    "counts": {
+     "units": 404,
+     "tokens": 27386,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 1106,
+      "del": 17,
+      "add": 4,
+      "verse-line": 10,
+      "gap": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-ion-grc",
+   "title": "Ion",
+   "native": "Ἴων",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg027.perseus-grc2",
+   "bookIds": [
+    "PlIon"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 3. Oxford: Clarendon Press, 1903 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1903",
+    "volume": "3"
+   },
+   "editionCatalogue": "Burnet, Oxford Classical Texts (1900–1907)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1903 3 Internet Archive",
+   "editionDisagreement": "Not resolved: the header gives the year 1903, the project’s catalogue labels the edition “Burnet, Oxford Classical Texts (1900–1907)”; the header gives volume 3, and the project’s print check read the work in volume 3, but the project’s rights record says volume 1.",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg027.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg027.perseus-grc2.xml",
+     "sha256": "f724ea0c5340b0a88d3d7380cf4aa9faf85c176401742183a17a57a8ea660ed9"
+    }
+   ],
+   "source": {
+    "units": 61,
+    "unitsSha256": "6d1594b0c12bde9884f23401a72a6b32f193625798d38c8e2d621a661cd66a12",
+    "counts": {
+     "units": 61,
+     "tokens": 4025,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 173,
+      "del": 1,
+      "verse-line": 25
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-philebus-grc",
+   "title": "Philebus",
+   "native": "Φίληβος",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg010.perseus-grc2",
+   "bookIds": [
+    "PlPhilebus"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 2. Oxford: Clarendon Press, 1910 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1910",
+    "volume": "2"
+   },
+   "editionCatalogue": "Burnet 1910 (OCT, vol. 2)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1910 2 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg010.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg010.perseus-grc2.xml",
+     "sha256": "dc883beef5113dc0b53804d5f186a5267bdcb63e44c364b042b2f919957b14bf"
+    }
+   ],
+   "source": {
+    "units": 282,
+    "unitsSha256": "50ac03a3129b7ac980d355f0b09336c0045aaf112f56aa0cc0b49fb932089e8b",
+    "counts": {
+     "units": 282,
+     "tokens": 18861,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 1141,
+      "del": 42,
+      "add": 16,
+      "verse-line": 2,
+      "corr": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-meno-grc",
+   "title": "Meno",
+   "native": "Μένων",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg024.perseus-grc2",
+   "bookIds": [
+    "PlMeno"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 3. Oxford: Clarendon Press, 1903 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1903",
+    "volume": "3"
+   },
+   "editionCatalogue": "Burnet, Oxford Classical Texts (1900–1907)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1903 3 Internet Archive",
+   "editionDisagreement": "Not resolved: the header gives the year 1903, the project’s catalogue labels the edition “Burnet, Oxford Classical Texts (1900–1907)”; the header gives volume 3, and the project’s print check read the work in volume 3, but the project’s rights record says volume 1.",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg024.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg024.perseus-grc2.xml",
+     "sha256": "3e4e91a8fd65d0b407d3e9c9dc62861b733f23f1aabb4c5fbba74f8ea74fc536"
+    }
+   ],
+   "source": {
+    "units": 151,
+    "unitsSha256": "c80c0376b39fb477581791f0e383ae7ff5d1420a588902f05d12e14b397393f3",
+    "counts": {
+     "units": 151,
+     "tokens": 10273,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 569,
+      "del": 3,
+      "verse-line": 15,
+      "add": 2,
+      "sic": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-alcibiades-1-grc",
+   "title": "Alcibiades 1",
+   "native": "Ἀλκιβιάδης αʹ",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "attributionNote": "Thrasyllus, tetralogy IV. Modern scholarship: Authenticity disputed since Schleiermacher",
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg013.perseus-grc2",
+   "bookIds": [
+    "PlAlcibiades1"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 2. Oxford: Clarendon Press, 1910 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1910",
+    "volume": "2"
+   },
+   "editionCatalogue": "Burnet 1910 (OCT, vol. 2)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1910 2 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg013.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg013.perseus-grc2.xml",
+     "sha256": "b1c58a2e05215d8ef91a8f47d3b36ba64d42d2194c25e824c28503a3c4fec15d"
+    }
+   ],
+   "source": {
+    "units": 162,
+    "unitsSha256": "07397c5736f2dfc664307c515a40b4ddc071275e92ffd400cefd064d0d0cf407",
+    "counts": {
+     "units": 162,
+     "tokens": 11179,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 906,
+      "del": 5,
+      "add": 13
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-alcibiades-2-grc",
+   "title": "Alcibiades 2",
+   "native": "Ἀλκιβιάδης βʹ",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "attributionNote": "Thrasyllus, tetralogy IV. Modern scholarship: Generally regarded as spurious",
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg014.perseus-grc2",
+   "bookIds": [
+    "PlAlcibiades2"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 2. Oxford: Clarendon Press, 1910 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1910",
+    "volume": "2"
+   },
+   "editionCatalogue": "Burnet 1910 (OCT, vol. 2)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1910 2 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg014.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg014.perseus-grc2.xml",
+     "sha256": "9250629e455d0f8d15a67f98d3a4b1a26e6b65033524c6ba6c044bfbbd5e7d4a"
+    }
+   ],
+   "source": {
+    "units": 67,
+    "unitsSha256": "84f1bb596ed8cb9f665d18e509bf714fc4746a063a058afde5fd11fc5afdf5c1",
+    "counts": {
+     "units": 67,
+     "tokens": 4364,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 184,
+      "add": 4,
+      "verse-line": 12,
+      "del": 3
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-charmides-grc",
+   "title": "Charmides",
+   "native": "Χαρμίδης",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [
+    "At 163c the transcription has a digit “1” before μετὰ τοῦ καλοῦ, at a page turn of the printed edition; the printed page has no numeral there. The digit is removed here and the place is marked; the transcription’s reading is kept beside it."
+   ],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg018.perseus-grc2",
+   "bookIds": [
+    "PlCharmides"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 3. Oxford: Clarendon Press, 1903 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1903",
+    "volume": "3"
+   },
+   "editionCatalogue": "Burnet 1913 (OCT, vol. 3)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1903 3 Internet Archive",
+   "editionDisagreement": "Not resolved: the header gives the year 1903, the project’s catalogue labels the edition “Burnet 1913 (OCT, vol. 3)”.",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg018.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg018.perseus-grc2.xml",
+     "sha256": "3dd8ad82d7952e5cf2c5ab0bb705d59ab6d7443c5ea072744212a280e08cc09d"
+    }
+   ],
+   "printCorrections": {
+    "count": 1,
+    "log": "provenance/CORRECTIONS.md",
+    "items": [
+     {
+      "id": "pc-plato-charmides-163c",
+      "section": "163c",
+      "transcription": "μὴ 1 μετὰ",
+      "printed": "μὴ μετὰ",
+      "edition": "John Burnet, Platonis Opera, Oxford Classical Texts (Scriptorum Classicorum Bibliotheca Oxoniensis), vol. III (Clarendon Press, Oxford; the scanned copy's title page bears no printed year, preface 1903; the printing is not established)",
+      "place": "Stephanus 163c: \"ὅταν μὴ\" ends the last line of the page headed 162 e (leaf n51, margin letter c); \"μετὰ τοῦ καλοῦ γίγνηται\" begins the first line of the page headed 163 c (leaf n52). No numeral stands at either place.",
+      "readings": "The approval record holds two readings that agree: a candidate reading proposed by one AI tool (Codex), and a reading of both page images by another (Claude).",
+      "scan": "operarecognovitb03platuoft",
+      "scanUrl": "https://archive.org/details/operarecognovitb03platuoft",
+      "image": "n51, n52"
+     }
+    ]
+   },
+   "source": {
+    "units": 118,
+    "unitsSha256": "da1ad9c3bb7221d60863653bd29e35a3bb324eabd1943b4bd39ad96549e41a80",
+    "counts": {
+     "units": 118,
+     "tokens": 8322,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "del": 14,
+      "add": 4,
+      "verse-line": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-laches-grc",
+   "title": "Laches",
+   "native": "Λάχης",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg019.perseus-grc2",
+   "bookIds": [
+    "PlLaches"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 3. Oxford: Clarendon Press, 1903 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1903",
+    "volume": "3"
+   },
+   "editionCatalogue": "Burnet 1903 (OCT, vol. 3)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1903 3 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg019.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg019.perseus-grc2.xml",
+     "sha256": "674bc6425d86ccb03fdbb632aa96728b23eaad77341b72787c57ada6ff1dc234"
+    }
+   ],
+   "source": {
+    "units": 115,
+    "unitsSha256": "64157cb34d485a0e7392fb286420f4c3ae4c2b6fc8104776f9e080988b94fc2f",
+    "counts": {
+     "units": 115,
+     "tokens": 7948,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 264,
+      "del": 9,
+      "add": 1,
+      "sic": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-lysis-grc",
+   "title": "Lysis",
+   "native": "Λύσις",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [
+    "At 204a the transcription has a Latin letter “v” (in “vν”); it is shown as it stands, unresolved."
+   ],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg020.perseus-grc2",
+   "bookIds": [
+    "PlLysis"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 3. Oxford: Clarendon Press, 1903 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1903",
+    "volume": "3"
+   },
+   "editionCatalogue": "Burnet 1903 (OCT, vol. 3)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1903 3 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg020.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg020.perseus-grc2.xml",
+     "sha256": "7f3ecad7b362e9fea8c97928a4a923a41d5e6982f0e3e2fca267e4f3c30624d9"
+    }
+   ],
+   "source": {
+    "units": 99,
+    "unitsSha256": "c4313b0dea731162bd5e9f5a43182fce6925dcbf554581a897146a147952353f",
+    "counts": {
+     "units": 99,
+     "tokens": 6955,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "del": 8,
+      "add": 5,
+      "verse-line": 5,
+      "gap": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-hipparchus-grc",
+   "title": "Hipparchus",
+   "native": "Ἵππαρχος",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "attributionNote": "Thrasyllus, tetralogy IV. Modern scholarship: Generally regarded as spurious",
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg015.perseus-grc2",
+   "bookIds": [
+    "PlHipparchus"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 2. Oxford: Clarendon Press, 1910 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1910",
+    "volume": "2"
+   },
+   "editionCatalogue": "Burnet 1910 (OCT, vol. 2)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1910 2 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg015.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg015.perseus-grc2.xml",
+     "sha256": "23dc268c0bdd41c68f632bb94c07c65096e29411a3e2be335e4a9c8a9a070eb7"
+    }
+   ],
+   "source": {
+    "units": 37,
+    "unitsSha256": "d9099ad5b3a1f8a4dd0808ec02e1cd41c206fa5d357259934148fb3a1c4edb4f",
+    "counts": {
+     "units": 37,
+     "tokens": 2403,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 161,
+      "add": 1,
+      "verse-line": 2,
+      "del": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-menexenus-grc",
+   "title": "Menexenus",
+   "native": "Μενέξενος",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg028.perseus-grc2",
+   "bookIds": [
+    "PlMenexenus"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 3. Oxford: Clarendon Press, 1903 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1903",
+    "volume": "3"
+   },
+   "editionCatalogue": "Burnet 1903 (OCT, vol. 3)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1903 3 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg028.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg028.perseus-grc2.xml",
+     "sha256": "c3462af34af2b63845f908142a2f1cd91b9a32d3ffa3d8130f1d5a461c3cb7da"
+    }
+   ],
+   "source": {
+    "units": 78,
+    "unitsSha256": "f68bd7d876753c1445b9b646b40a78aad08314fbb176d20ad474edbd3ab33b18",
+    "counts": {
+     "units": 78,
+     "tokens": 4856,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 45,
+      "del": 2,
+      "add": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-statesman-grc",
+   "title": "Statesman",
+   "native": "Πολιτικός",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg008.perseus-grc2",
+   "bookIds": [
+    "PlStatesman"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 1. Oxford: Clarendon Press, 1905 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1905",
+    "volume": "1"
+   },
+   "editionCatalogue": "Burnet 1905 (OCT, vol. 1)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1905 1 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg008.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg008.perseus-grc2.xml",
+     "sha256": "1f4da9d5b0e2c2318bb0214cb4c8ec301368a51547534805be82764e657ac1c8"
+    }
+   ],
+   "source": {
+    "units": 272,
+    "unitsSha256": "44b1419bd81d5077ff163dc4f1cd74acb7f603f1dae8cd41d60fc8c5bb35c64e",
+    "counts": {
+     "units": 272,
+     "tokens": 18315,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "del": 18,
+      "speaker-label": 897,
+      "add": 6
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-minos-grc",
+   "title": "Minos",
+   "native": "Μίνως",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "attributionNote": "Thrasyllus, tetralogy IX. Modern scholarship: Generally regarded as spurious",
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg033.perseus-grc2",
+   "bookIds": [
+    "PlMinos"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 5.1. Oxford: Clarendon Press, 1915 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1915",
+    "volume": "5.1"
+   },
+   "editionCatalogue": "Burnet 1914 (OCT, vol. 5)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1915 5.1 Internet Archive",
+   "editionDisagreement": "Not resolved: the header gives the year 1915, the project’s catalogue labels the edition “Burnet 1914 (OCT, vol. 5)”.",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg033.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg033.perseus-grc2.xml",
+     "sha256": "b649f2516cc62c80b8d1c8da6c4dc411f45b0e0408782d7891a7fc7f334c745d"
+    }
+   ],
+   "source": {
+    "units": 42,
+    "unitsSha256": "7d2c241d949003455283db8a7986d492966ae8bfbd7abb602fe9dcdba6f1e58e",
+    "counts": {
+     "units": 42,
+     "tokens": 3019,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 191,
+      "add": 2,
+      "verse-line": 6
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-republic-grc",
+   "title": "Republic",
+   "native": "Πολιτεία",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "book",
+    "stephanus"
+   ],
+   "schemes": [
+    "book/stephanus"
+   ],
+   "grouping": "by book, then pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg030.perseus-grc2",
+   "bookIds": [
+    "PlRepublic1",
+    "PlRepublic2",
+    "PlRepublic3",
+    "PlRepublic4",
+    "PlRepublic5",
+    "PlRepublic6",
+    "PlRepublic7",
+    "PlRepublic8",
+    "PlRepublic9",
+    "PlRepublic10"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 4. Oxford: Clarendon Press, 1905 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1905",
+    "volume": "4"
+   },
+   "editionCatalogue": "Burnet 1902 (OCT)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1905 4 Internet Archive",
+   "editionDisagreement": "Not resolved: the header gives the year 1905, the project’s catalogue labels the edition “Burnet 1902 (OCT)”.",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg030.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg030.perseus-grc2.xml",
+     "sha256": "90e24f89d9636f745409bf4bce825892a72549089ee8922f35393468c358f1af"
+    }
+   ],
+   "source": {
+    "units": 1355,
+    "unitsSha256": "75708be2575c4bb12dd6199b6c3c5ef518a3f532e19968eec761b9e84d00db09",
+    "counts": {
+     "units": 1355,
+     "tokens": 88264,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "verse-line": 92,
+      "del": 31,
+      "add": 18,
+      "gap": 15,
+      "sic": 3
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-laws-grc",
+   "title": "Laws",
+   "native": "Νόμοι",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "book",
+    "stephanus"
+   ],
+   "schemes": [
+    "book/stephanus"
+   ],
+   "grouping": "by book, then pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg034.perseus-grc2",
+   "bookIds": [
+    "PlLaws1",
+    "PlLaws2",
+    "PlLaws3",
+    "PlLaws4",
+    "PlLaws5",
+    "PlLaws6",
+    "PlLaws7",
+    "PlLaws8",
+    "PlLaws9",
+    "PlLaws10",
+    "PlLaws11",
+    "PlLaws12"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 5.1. Oxford: Clarendon Press, 1915 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1915",
+    "volume": "5.1"
+   },
+   "editionCatalogue": "Burnet 1907 (OCT)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1915 5.1 Internet Archive",
+   "editionDisagreement": "Not resolved: the header gives the year 1915, the project’s catalogue labels the edition “Burnet 1907 (OCT)”.",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg034.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg034.perseus-grc2.xml",
+     "sha256": "ba984558a04d286eca419b41fd1e09baf1bae73f299f8ce533750f2129051dc1"
+    }
+   ],
+   "source": {
+    "units": 1591,
+    "unitsSha256": "0a7c0644160b8c845ba3003d66eefa1237068fe38be4034f9f06f2d758ef1f83",
+    "counts": {
+     "units": 1591,
+     "tokens": 104980,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 1998,
+      "verse-line": 30,
+      "add": 13,
+      "del": 11,
+      "gap": 5,
+      "sic": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-epinomis-grc",
+   "title": "Epinomis",
+   "native": "Ἐπινομίς",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "attributionNote": "Thrasyllus, tetralogy IX. Modern scholarship: Attributed in antiquity to Philip of Opus (D.L. 3.37)",
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg035.perseus-grc2",
+   "bookIds": [
+    "PlEpinomis"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 5.2. Oxford: Clarendon Press, 1915 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1915",
+    "volume": "5.2"
+   },
+   "editionCatalogue": "Burnet 1914 (OCT, vol. 5)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1915 5.2 Internet Archive",
+   "editionDisagreement": "Not resolved: the header gives the year 1915, the project’s catalogue labels the edition “Burnet 1914 (OCT, vol. 5)”.",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg035.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg035.perseus-grc2.xml",
+     "sha256": "3d28a302b056370c3397a9cbdc0f1d896621d63774beff2c6388ff449f55616f"
+    }
+   ],
+   "source": {
+    "units": 99,
+    "unitsSha256": "bcf3bab89058ade698560701bb5e78ee5b1a5cd0c19742d0e8c1ded62f3ffea2",
+    "counts": {
+     "units": 99,
+     "tokens": 6362,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 45,
+      "sic": 2,
+      "del": 5,
+      "add": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-timaeus-grc",
+   "title": "Timaeus",
+   "native": "Τίμαιος",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg031.perseus-grc2",
+   "bookIds": [
+    "PlTimaeus"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 4. Oxford: Clarendon Press, 1905 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1905",
+    "volume": "4"
+   },
+   "editionCatalogue": "Burnet 1905 (OCT, vol. 4)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1905 4 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg031.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg031.perseus-grc2.xml",
+     "sha256": "e0c4cb6d7409e89e199e19f49f39741ceb1b77d05144855a7004c535fe3803b2"
+    }
+   ],
+   "source": {
+    "units": 364,
+    "unitsSha256": "6b67720bb404db746da7d5eabca129822c628236bd47e7b334f1a158d89dc327",
+    "counts": {
+     "units": 364,
+     "tokens": 23790,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 112,
+      "del": 5,
+      "sic": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-critias-grc",
+   "title": "Critias",
+   "native": "Κριτίας",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg032.perseus-grc2",
+   "bookIds": [
+    "PlCritias"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 4. Oxford: Clarendon Press, 1905 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1905",
+    "volume": "4"
+   },
+   "editionCatalogue": "Burnet 1905 (OCT, vol. 4)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1905 4 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg032.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg032.perseus-grc2.xml",
+     "sha256": "1ec036ea314f614d2c646e708e9aafbc915fd67cc51be3fb127abf18fc44c49a"
+    }
+   ],
+   "source": {
+    "units": 76,
+    "unitsSha256": "8b6bf7371e2d949cc5aff8f78f99cfed35fd408d89edae496a0d2b93de955f5a",
+    "counts": {
+     "units": 76,
+     "tokens": 4973,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 19,
+      "sic": 1,
+      "add": 1,
+      "del": 1,
+      "gap": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-parmenides-grc",
+   "title": "Parmenides",
+   "native": "Παρμενίδης",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg009.perseus-grc2",
+   "bookIds": [
+    "PlParmenides"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 2. Oxford: Clarendon Press, 1910 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1910",
+    "volume": "2"
+   },
+   "editionCatalogue": "Burnet 1910 (OCT, vol. 2)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1910 2 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg009.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg009.perseus-grc2.xml",
+     "sha256": "aaaccc242bd7de2837187204a12cbce04e211f7c02e4bacfe57ae3eca00ee56f"
+    }
+   ],
+   "source": {
+    "units": 201,
+    "unitsSha256": "7cabd2c51f503244680bd635eb10dc3c6d3b1a5744d1539c4f7ab7c9852f8176",
+    "counts": {
+     "units": 201,
+     "tokens": 15261,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "del": 14,
+      "add": 5
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-symposium-grc",
+   "title": "Symposium",
+   "native": "Συμπόσιον",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg011.perseus-grc2",
+   "bookIds": [
+    "PlSymposium"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 2. Oxford: Clarendon Press, 1910 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1910",
+    "volume": "2"
+   },
+   "editionCatalogue": "Burnet 1910 (OCT, vol. 2)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1910 2 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg011.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg011.perseus-grc2.xml",
+     "sha256": "ebd781204d62f178d9f52f0c3a8963405988a14ab9a67c4a6f226aebfca58fcf"
+    }
+   ],
+   "source": {
+    "units": 257,
+    "unitsSha256": "1214100b5af8279966963dda7408c0ec5927f2701e6558f207e9b862890b26d2",
+    "counts": {
+     "units": 257,
+     "tokens": 17355,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 5,
+      "add": 5,
+      "verse-line": 10,
+      "gap": 3,
+      "corr": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-phaedrus-grc",
+   "title": "Phaedrus",
+   "native": "Φαῖδρος",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg012.perseus-grc2",
+   "bookIds": [
+    "PlPhaedrus"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 2. Oxford: Clarendon Press, 1910 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1910",
+    "volume": "2"
+   },
+   "editionCatalogue": "Burnet 1910 (OCT, vol. 2)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1910 2 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg012.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg012.perseus-grc2.xml",
+     "sha256": "a52419221ff5de00680924bf34fdac9591e52f8c10ea2fb6c57cbf3274f0bb26"
+    }
+   ],
+   "source": {
+    "units": 261,
+    "unitsSha256": "90bb57431a4b75115b66b1478ad41af65fc179dd70edae997b4fba9060ae77af",
+    "counts": {
+     "units": 261,
+     "tokens": 17019,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 399,
+      "add": 13,
+      "del": 13,
+      "verse-line": 10
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-greater-hippias-grc",
+   "title": "Greater Hippias",
+   "native": "Ἱππίας μείζων",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "attributionNote": "Thrasyllus, tetralogy VII. Modern scholarship: Authenticity disputed",
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg025.perseus-grc2",
+   "bookIds": [
+    "PlGreaterHippias"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 3. Oxford: Clarendon Press, 1903 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1903",
+    "volume": "3"
+   },
+   "editionCatalogue": "Burnet 1903 (OCT, vol. 3)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1903 3 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg025.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg025.perseus-grc2.xml",
+     "sha256": "c23665a372cd6a863438ed4fa8dc38f7219317996671c05b2b66fb6de0bcae85"
+    }
+   ],
+   "source": {
+    "units": 119,
+    "unitsSha256": "82d97a75979597b402c25207535074c4dbc2d73be4d7ef519391c516693df384",
+    "counts": {
+     "units": 119,
+     "tokens": 8811,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 356,
+      "del": 4
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-letters-grc",
+   "title": "Letters",
+   "native": "Ἐπιστολαί",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "letter",
+    "stephanus"
+   ],
+   "schemes": [
+    "letter/stephanus"
+   ],
+   "grouping": "one page per letter",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "attributionNote": "Transmitted among Plato’s works (Thrasyllus, tetralogy IX). The authenticity of the individual letters is disputed (VII and VIII are the most often defended); they are kept here by traditional attribution.",
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg036.perseus-grc2",
+   "bookIds": [
+    "PlLetters"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 5.2. Oxford: Clarendon Press, 1915 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1915",
+    "volume": "5.2"
+   },
+   "editionCatalogue": "Burnet 1914 (OCT, vol. 5)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1915 5.2 Internet Archive",
+   "editionDisagreement": "Not resolved: the header gives the year 1915, the project’s catalogue labels the edition “Burnet 1914 (OCT, vol. 5)”.",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg036.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg036.perseus-grc2.xml",
+     "sha256": "b4c59235d3705c83ab25884bf52eca92afb1b8d951dbf9ed72ddc7e12c29371a"
+    }
+   ],
+   "source": {
+    "units": 280,
+    "unitsSha256": "f7d52d8bc82e7af7e8699083307f8a987d8193b8b92d1dceff8a57ad9ce59395",
+    "counts": {
+     "units": 280,
+     "tokens": 16967,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "verse-line": 11,
+      "del": 2,
+      "gap": 1,
+      "add": 3
+     }
+    }
+   }
+  },
+  {
+   "workId": "plato-cleitophon-grc",
+   "title": "Cleitophon",
+   "native": "Κλειτοφῶν",
+   "dialect": "Attic prose",
+   "kind": "prose",
+   "scheme": [
+    "stephanus"
+   ],
+   "schemes": [
+    "stephanus"
+   ],
+   "grouping": "pages of 5 Stephanus pages (fixed ranges of the stephanus number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "John Burnet",
+   "witnessLabels": 0,
+   "attributionNote": "Thrasyllus, tetralogy VIII. Modern scholarship: Authenticity disputed",
+   "ctsUrn": "urn:cts:greekLit:tlg0059.tlg029.perseus-grc2",
+   "bookIds": [
+    "PlCleitophon"
+   ],
+   "titleSource": "the project’s English name for the work",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "John Burnet, Platonis Opera, volume 4. Oxford: Clarendon Press, 1905 (as the transcription’s header states it; the printing is not established).",
+   "editionStatement": {
+    "author": "Plato",
+    "title": "Platonis Opera",
+    "editor": "John Burnet",
+    "place": "Oxford",
+    "publisher": "Clarendon Press",
+    "year": "1905",
+    "volume": "4"
+   },
+   "editionCatalogue": "Burnet 1905 (OCT, vol. 4)",
+   "editionHeader": "Plato Platonis Opera John Burnet Oxford Clarendon Press 1905 4 Internet Archive",
+   "fileLicence": "The file itself states no licence (see transcriptionLicence).",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0059.tlg029.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0059.tlg029.perseus-grc2.xml",
+     "sha256": "5660346cff4afa07917b5939afb5a8537dcb7de5f31f53bb488a93b991a11054"
+    }
+   ],
+   "source": {
+    "units": 21,
+    "unitsSha256": "e21d00b53ffe4ab1fa05973293dc47351a585f3ba716bde0dc597019cb137186",
+    "counts": {
+     "units": 21,
+     "tokens": 1558,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 0,
+     "labels": 0,
+     "marks": {
+      "speaker-label": 6,
+      "del": 2
+     }
+    }
+   }
+  }
+ ],
+ "excluded": [],
+ "totals": {
+  "works": 36,
+  "books": 56,
+  "chapters": 393,
+  "units": 8559,
+  "characters": 3410498
+ },
+ "limits": "This reader adds no translation, commentary or apparatus. The text has not been proofread against the printed edition as a whole. A sample was compared with page scans (183 places, 7,320 words). It found differences that are not corrected here: most are capital letters and punctuation, and a few are accents, breathings, editorial brackets, spacing, or speaker labels that the printed page does not have. No accuracy rate is claimed for the rest. The scans used may be of a different printing from the one transcribed; which printing was transcribed is not established. The speaker label that opens 29 of the works had been lost when the text was cut into sections; it was restored from the transcription. 17 speaker labels that the transcription has just before a section mark are shown at the start of the section that follows. In Alcibiades 1, at 115e, 128a, 128b and 133c, the brackets ⟨ ⟩ do not enclose the speaker labels, although the edition’s supplement, as the transcription marks it, includes them. Nothing here has been reviewed by a specialist. The use of the printed edition in any particular country has not been decided, and no lawyer has reviewed the rights evidence. The repository’s README also says: “You must offer Perseus any modifications you make.” The corrections made here have not yet been offered. The look-up of tapped words was measured against the hosted word tables in 29 sections (22 December 2026); for the rest of the text it has been tested on this computer only. The word tables this reader reads are its own corrected set: 5,595 rows that listed εἶεν, εἶμεν, εἶτε, εἶτον, εἴτην, εἴταν and εἶμες under about a thousand other verbs were left out, so that these words are shown under εἰμί. The word tables have no entry for εἶεν as the particle “well then”: where it stands so, a card can only show it as a form of εἰμί. A word that carries a second accent before an enclitic is looked up without its accents, and may be shown under the wrong form: εἶμέν at Statesman 268c is. Charmides: At 163c the transcription has a digit “1” before μετὰ τοῦ καλοῦ, at a page turn of the printed edition; the printed page has no numeral there. The digit is removed here and the place is marked; the transcription’s reading is kept beside it. Lysis: At 204a the transcription has a Latin letter “v” (in “vν”); it is shown as it stands, unresolved."
+}

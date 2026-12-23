@@ -1,0 +1,2260 @@
+[
+ {
+  "id": "PlEuthyphro",
+  "lang": "el",
+  "en": "Euthyphro",
+  "native": "Εὐθύφρων",
+  "section": "plato-euthyphro-grc",
+  "verses": [
+   19,
+   25,
+   25,
+   1
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Euthyphro",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Euthyphro",
+  "chapterLabels": [
+   "2a–5e",
+   "6a–10e",
+   "11a–15e",
+   "16a"
+  ],
+  "unitTitles": [
+   "2a–5e",
+   "6a–10e",
+   "11a–15e",
+   "16a"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlApology",
+  "lang": "el",
+  "en": "Apology",
+  "native": "Ἀπολογία Σωκράτους",
+  "section": "plato-apology-grc",
+  "verses": [
+   19,
+   25,
+   25,
+   25,
+   25,
+   6
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Apology",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Apology",
+  "chapterLabels": [
+   "17a–20e",
+   "21a–25e",
+   "26a–30e",
+   "31a–35e",
+   "36a–40e",
+   "41a–42a"
+  ],
+  "unitTitles": [
+   "17a–20e",
+   "21a–25e",
+   "26a–30e",
+   "31a–35e",
+   "36a–40e",
+   "41a–42a"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlCrito",
+  "lang": "el",
+  "en": "Crito",
+  "native": "Κρίτων",
+  "section": "plato-crito-grc",
+  "verses": [
+   14,
+   25,
+   20
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Crito",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Crito",
+  "chapterLabels": [
+   "43a–45e",
+   "46a–50e",
+   "51a–54e"
+  ],
+  "unitTitles": [
+   "43a–45e",
+   "46a–50e",
+   "51a–54e"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlPhaedo",
+  "lang": "el",
+  "en": "Phaedo",
+  "native": "Φαίδων",
+  "section": "plato-phaedo-grc",
+  "verses": [
+   17,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   11
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Phaedo",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Phaedo",
+  "chapterLabels": [
+   "57a–60e",
+   "61a–65e",
+   "66a–70e",
+   "71a–75e",
+   "76a–80e",
+   "81a–85e",
+   "86a–90e",
+   "91a–95e",
+   "96a–100e",
+   "101a–105e",
+   "106a–110e",
+   "111a–115e",
+   "116a–118a"
+  ],
+  "unitTitles": [
+   "57a–60e",
+   "61a–65e",
+   "66a–70e",
+   "71a–75e",
+   "76a–80e",
+   "81a–85e",
+   "86a–90e",
+   "91a–95e",
+   "96a–100e",
+   "101a–105e",
+   "106a–110e",
+   "111a–115e",
+   "116a–118a"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlTheages",
+  "lang": "el",
+  "en": "Theages",
+  "native": "Θεάγης",
+  "section": "plato-theages-grc",
+  "verses": [
+   24,
+   25,
+   1
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Theages",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Theages",
+  "chapterLabels": [
+   "121a–125e",
+   "126a–130e",
+   "131a"
+  ],
+  "unitTitles": [
+   "121a–125e",
+   "126a–130e",
+   "131a"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLovers",
+  "lang": "el",
+  "en": "Lovers",
+  "native": "Ἐρασταί",
+  "section": "plato-lovers-grc",
+  "verses": [
+   19,
+   16
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Lovers",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Lovers",
+  "chapterLabels": [
+   "132a–135e",
+   "136a–139a"
+  ],
+  "unitTitles": [
+   "132a–135e",
+   "136a–139a"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlTheaetetus",
+  "lang": "el",
+  "en": "Theaetetus",
+  "native": "Θεαίτητος",
+  "section": "plato-theaetetus-grc",
+  "verses": [
+   19,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   24
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Theaetetus",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Theaetetus",
+  "chapterLabels": [
+   "142a–145e",
+   "146a–150e",
+   "151a–155e",
+   "156a–160e",
+   "161a–165e",
+   "166a–170e",
+   "171a–175e",
+   "176a–180e",
+   "181a–185e",
+   "186a–190e",
+   "191a–195e",
+   "196a–200e",
+   "201a–205e",
+   "206a–210d"
+  ],
+  "unitTitles": [
+   "142a–145e",
+   "146a–150e",
+   "151a–155e",
+   "156a–160e",
+   "161a–165e",
+   "166a–170e",
+   "171a–175e",
+   "176a–180e",
+   "181a–185e",
+   "186a–190e",
+   "191a–195e",
+   "196a–200e",
+   "201a–205e",
+   "206a–210d"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlSophist",
+  "lang": "el",
+  "en": "Sophist",
+  "native": "Σοφιστής",
+  "section": "plato-sophist-grc",
+  "verses": [
+   24,
+   25,
+   24,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   14
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Sophist",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Sophist",
+  "chapterLabels": [
+   "216a–220e",
+   "221a–225e",
+   "226a–230e",
+   "231a–235e",
+   "236a–240e",
+   "241a–245e",
+   "246a–250e",
+   "251a–255e",
+   "256a–260e",
+   "261a–265e",
+   "266a–268d"
+  ],
+  "unitTitles": [
+   "216a–220e",
+   "221a–225e",
+   "226a–230e",
+   "231a–235e",
+   "236a–240e",
+   "241a–245e",
+   "246a–250e",
+   "251a–255e",
+   "256a–260e",
+   "261a–265e",
+   "266a–268d"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlEuthydemus",
+  "lang": "el",
+  "en": "Euthydemus",
+  "native": "Εὐθύδημος",
+  "section": "plato-euthydemus-grc",
+  "verses": [
+   24,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   8
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Euthydemus",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Euthydemus",
+  "chapterLabels": [
+   "271a–275e",
+   "276a–280e",
+   "281a–285e",
+   "286a–290e",
+   "291a–295e",
+   "296a–300e",
+   "301a–305e",
+   "306a–307c"
+  ],
+  "unitTitles": [
+   "271a–275e",
+   "276a–280e",
+   "281a–285e",
+   "286a–290e",
+   "291a–295e",
+   "296a–300e",
+   "301a–305e",
+   "306a–307c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlProtagoras",
+  "lang": "el",
+  "en": "Protagoras",
+  "native": "Πρωταγόρας",
+  "section": "plato-protagoras-grc",
+  "verses": [
+   9,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   6
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Protagoras",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Protagoras",
+  "chapterLabels": [
+   "309a–310e",
+   "311a–315e",
+   "316a–320e",
+   "321a–325e",
+   "326a–330e",
+   "331a–335e",
+   "336a–340e",
+   "341a–345e",
+   "346a–350e",
+   "351a–355e",
+   "356a–360e",
+   "361a–362a"
+  ],
+  "unitTitles": [
+   "309a–310e",
+   "311a–315e",
+   "316a–320e",
+   "321a–325e",
+   "326a–330e",
+   "331a–335e",
+   "336a–340e",
+   "341a–345e",
+   "346a–350e",
+   "351a–355e",
+   "356a–360e",
+   "361a–362a"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLesserHippias",
+  "lang": "el",
+  "en": "Lesser Hippias",
+  "native": "Ἱππίας ἐλάττων",
+  "section": "plato-lesser-hippias-grc",
+  "verses": [
+   14,
+   25,
+   25,
+   3
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Lesser Hippias",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Lesser Hippias",
+  "chapterLabels": [
+   "363a–365e",
+   "366a–370e",
+   "371a–375e",
+   "376a–376c"
+  ],
+  "unitTitles": [
+   "363a–365e",
+   "366a–370e",
+   "371a–375e",
+   "376a–376c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlCratylus",
+  "lang": "el",
+  "en": "Cratylus",
+  "native": "Κρατύλος",
+  "section": "plato-cratylus-grc",
+  "verses": [
+   12,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   24
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Cratylus",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Cratylus",
+  "chapterLabels": [
+   "383a–385e",
+   "386a–390e",
+   "391a–395e",
+   "396a–400e",
+   "401a–405e",
+   "406a–410e",
+   "411a–415e",
+   "416a–420e",
+   "421a–425e",
+   "426a–430e",
+   "431a–435e",
+   "436a–440e"
+  ],
+  "unitTitles": [
+   "383a–385e",
+   "386a–390e",
+   "391a–395e",
+   "396a–400e",
+   "401a–405e",
+   "406a–410e",
+   "411a–415e",
+   "416a–420e",
+   "421a–425e",
+   "426a–430e",
+   "431a–435e",
+   "436a–440e"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlGorgias",
+  "lang": "el",
+  "en": "Gorgias",
+  "native": "Γοργίας",
+  "section": "plato-gorgias-grc",
+  "verses": [
+   19,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   10
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Gorgias",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Gorgias",
+  "chapterLabels": [
+   "447a–450e",
+   "451a–455e",
+   "456a–460e",
+   "461a–465e",
+   "466a–470e",
+   "471a–475e",
+   "476a–480e",
+   "481a–485e",
+   "486a–490e",
+   "491a–495e",
+   "496a–500e",
+   "501a–505e",
+   "506a–510e",
+   "511a–515e",
+   "516a–520e",
+   "521a–525e",
+   "526a–527e"
+  ],
+  "unitTitles": [
+   "447a–450e",
+   "451a–455e",
+   "456a–460e",
+   "461a–465e",
+   "466a–470e",
+   "471a–475e",
+   "476a–480e",
+   "481a–485e",
+   "486a–490e",
+   "491a–495e",
+   "496a–500e",
+   "501a–505e",
+   "506a–510e",
+   "511a–515e",
+   "516a–520e",
+   "521a–525e",
+   "526a–527e"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlIon",
+  "lang": "el",
+  "en": "Ion",
+  "native": "Ἴων",
+  "section": "plato-ion-grc",
+  "verses": [
+   4,
+   25,
+   25,
+   7
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Ion",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Ion",
+  "chapterLabels": [
+   "530a–530d",
+   "531a–535e",
+   "536a–540e",
+   "541a–542b"
+  ],
+  "unitTitles": [
+   "530a–530d",
+   "531a–535e",
+   "536a–540e",
+   "541a–542b"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlPhilebus",
+  "lang": "el",
+  "en": "Philebus",
+  "native": "Φίληβος",
+  "section": "plato-philebus-grc",
+  "verses": [
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   7
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Philebus",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Philebus",
+  "chapterLabels": [
+   "11a–15e",
+   "16a–20e",
+   "21a–25e",
+   "26a–30e",
+   "31a–35e",
+   "36a–40e",
+   "41a–45e",
+   "46a–50e",
+   "51a–55e",
+   "56a–60e",
+   "61a–65e",
+   "66a–67b"
+  ],
+  "unitTitles": [
+   "11a–15e",
+   "16a–20e",
+   "21a–25e",
+   "26a–30e",
+   "31a–35e",
+   "36a–40e",
+   "41a–45e",
+   "46a–50e",
+   "51a–55e",
+   "56a–60e",
+   "61a–65e",
+   "66a–67b"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlMeno",
+  "lang": "el",
+  "en": "Meno",
+  "native": "Μένων",
+  "section": "plato-meno-grc",
+  "verses": [
+   3,
+   25,
+   25,
+   25,
+   25,
+   25,
+   23
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Meno",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Meno",
+  "chapterLabels": [
+   "70a–70c",
+   "71a–75e",
+   "76a–80e",
+   "81a–85e",
+   "86a–90e",
+   "91a–95e",
+   "96a–100c"
+  ],
+  "unitTitles": [
+   "70a–70c",
+   "71a–75e",
+   "76a–80e",
+   "81a–85e",
+   "86a–90e",
+   "91a–95e",
+   "96a–100c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlAlcibiades1",
+  "lang": "el",
+  "en": "Alcibiades 1",
+  "native": "Ἀλκιβιάδης αʹ",
+  "section": "plato-alcibiades-1-grc",
+  "verses": [
+   12,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Alcibiades 1",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Alcibiades 1",
+  "chapterLabels": [
+   "103a–105e",
+   "106a–110e",
+   "111a–115e",
+   "116a–120e",
+   "121a–125e",
+   "126a–130e",
+   "131a–135e"
+  ],
+  "unitTitles": [
+   "103a–105e",
+   "106a–110e",
+   "111a–115e",
+   "116a–120e",
+   "121a–125e",
+   "126a–130e",
+   "131a–135e"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlAlcibiades2",
+  "lang": "el",
+  "en": "Alcibiades 2",
+  "native": "Ἀλκιβιάδης βʹ",
+  "section": "plato-alcibiades-2-grc",
+  "verses": [
+   14,
+   25,
+   25,
+   3
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Alcibiades 2",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Alcibiades 2",
+  "chapterLabels": [
+   "138a–140e",
+   "141a–145e",
+   "146a–150e",
+   "151a–151c"
+  ],
+  "unitTitles": [
+   "138a–140e",
+   "141a–145e",
+   "146a–150e",
+   "151a–151c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlCharmides",
+  "lang": "el",
+  "en": "Charmides",
+  "native": "Χαρμίδης",
+  "section": "plato-charmides-grc",
+  "verses": [
+   14,
+   25,
+   25,
+   25,
+   25,
+   4
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Charmides",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Charmides",
+  "chapterLabels": [
+   "153a–155e",
+   "156a–160e",
+   "161a–165e",
+   "166a–170e",
+   "171a–175e",
+   "176a–176d"
+  ],
+  "unitTitles": [
+   "153a–155e",
+   "156a–160e",
+   "161a–165e",
+   "166a–170e",
+   "171a–175e",
+   "176a–176d"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att).",
+  "unitNotes": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "At 163c the transcription has a digit “1” before μετὰ τοῦ καλοῦ, at a page turn of the printed edition; the printed page has no numeral there. The digit is removed here and the place is marked; the transcription’s reading is kept beside it."
+  ]
+ },
+ {
+  "id": "PlLaches",
+  "lang": "el",
+  "en": "Laches",
+  "native": "Λάχης",
+  "section": "plato-laches-grc",
+  "verses": [
+   12,
+   25,
+   25,
+   25,
+   25,
+   3
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laches",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Laches",
+  "chapterLabels": [
+   "178a–180e",
+   "181a–185e",
+   "186a–190e",
+   "191a–195e",
+   "196a–200e",
+   "201a–201c"
+  ],
+  "unitTitles": [
+   "178a–180e",
+   "181a–185e",
+   "186a–190e",
+   "191a–195e",
+   "196a–200e",
+   "201a–201c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLysis",
+  "lang": "el",
+  "en": "Lysis",
+  "native": "Λύσις",
+  "section": "plato-lysis-grc",
+  "verses": [
+   12,
+   25,
+   25,
+   25,
+   12
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Lysis",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Lysis",
+  "chapterLabels": [
+   "203a–205e",
+   "206a–210e",
+   "211a–215e",
+   "216a–220e",
+   "221a–223b"
+  ],
+  "unitTitles": [
+   "203a–205e",
+   "206a–210e",
+   "211a–215e",
+   "216a–220e",
+   "221a–223b"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att).",
+  "unitNotes": [
+   "",
+   "",
+   "",
+   "",
+   "At 204a the transcription has a Latin letter “v” (in “vν”); it is shown as it stands, unresolved."
+  ]
+ },
+ {
+  "id": "PlHipparchus",
+  "lang": "el",
+  "en": "Hipparchus",
+  "native": "Ἵππαρχος",
+  "section": "plato-hipparchus-grc",
+  "verses": [
+   4,
+   25,
+   8
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Hipparchus",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Hipparchus",
+  "chapterLabels": [
+   "225a–225d",
+   "226a–230e",
+   "231a–232c"
+  ],
+  "unitTitles": [
+   "225a–225d",
+   "226a–230e",
+   "231a–232c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlMenexenus",
+  "lang": "el",
+  "en": "Menexenus",
+  "native": "Μενέξενος",
+  "section": "plato-menexenus-grc",
+  "verses": [
+   8,
+   25,
+   25,
+   20
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Menexenus",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Menexenus",
+  "chapterLabels": [
+   "234a–235e",
+   "236a–240e",
+   "241a–245e",
+   "246a–249e"
+  ],
+  "unitTitles": [
+   "234a–235e",
+   "236a–240e",
+   "241a–245e",
+   "246a–249e"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlStatesman",
+  "lang": "el",
+  "en": "Statesman",
+  "native": "Πολιτικός",
+  "section": "plato-statesman-grc",
+  "verses": [
+   19,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   3
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Statesman",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Statesman",
+  "chapterLabels": [
+   "257a–260e",
+   "261a–265e",
+   "266a–270e",
+   "271a–275e",
+   "276a–280e",
+   "281a–285e",
+   "286a–290e",
+   "291a–295e",
+   "296a–300e",
+   "301a–305e",
+   "306a–310e",
+   "311a–311c"
+  ],
+  "unitTitles": [
+   "257a–260e",
+   "261a–265e",
+   "266a–270e",
+   "271a–275e",
+   "276a–280e",
+   "281a–285e",
+   "286a–290e",
+   "291a–295e",
+   "296a–300e",
+   "301a–305e",
+   "306a–310e",
+   "311a–311c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlMinos",
+  "lang": "el",
+  "en": "Minos",
+  "native": "Μίνως",
+  "section": "plato-minos-grc",
+  "verses": [
+   13,
+   25,
+   4
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Minos",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Minos",
+  "chapterLabels": [
+   "313a–315e",
+   "316a–320e",
+   "321a–321d"
+  ],
+  "unitTitles": [
+   "313a–315e",
+   "316a–320e",
+   "321a–321d"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlRepublic1",
+  "lang": "el",
+  "en": "Republic 1",
+  "native": "Πολιτεία",
+  "section": "plato-republic-grc",
+  "verses": [
+   18,
+   25,
+   25,
+   25,
+   25,
+   18
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Republic 1",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Republic",
+  "chapterLabels": [
+   "327a–330e",
+   "331a–335e",
+   "336a–340e",
+   "341a–345e",
+   "346a–350e",
+   "351a–354c"
+  ],
+  "unitTitles": [
+   "327a–330e",
+   "331a–335e",
+   "336a–340e",
+   "341a–345e",
+   "346a–350e",
+   "351a–354c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlRepublic2",
+  "lang": "el",
+  "en": "Republic 2",
+  "native": "Πολιτεία",
+  "section": "plato-republic-grc",
+  "verses": [
+   19,
+   25,
+   25,
+   25,
+   25,
+   13
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Republic 2",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Republic",
+  "chapterLabels": [
+   "357a–360e",
+   "361a–365e",
+   "366a–370e",
+   "371a–375e",
+   "376a–380e",
+   "381a–383c"
+  ],
+  "unitTitles": [
+   "357a–360e",
+   "361a–365e",
+   "366a–370e",
+   "371a–375e",
+   "376a–380e",
+   "381a–383c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlRepublic3",
+  "lang": "el",
+  "en": "Republic 3",
+  "native": "Πολιτεία",
+  "section": "plato-republic-grc",
+  "verses": [
+   24,
+   25,
+   25,
+   25,
+   25,
+   25,
+   7
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Republic 3",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Republic",
+  "chapterLabels": [
+   "386a–390e",
+   "391a–395e",
+   "396a–400e",
+   "401a–405e",
+   "406a–410e",
+   "411a–415e",
+   "416a–417b"
+  ],
+  "unitTitles": [
+   "386a–390e",
+   "391a–395e",
+   "396a–400e",
+   "401a–405e",
+   "406a–410e",
+   "411a–415e",
+   "416a–417b"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlRepublic4",
+  "lang": "el",
+  "en": "Republic 4",
+  "native": "Πολιτεία",
+  "section": "plato-republic-grc",
+  "verses": [
+   6,
+   25,
+   25,
+   25,
+   25,
+   25
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Republic 4",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Republic",
+  "chapterLabels": [
+   "419a–420e",
+   "421a–425e",
+   "426a–430e",
+   "431a–435e",
+   "436a–440e",
+   "441a–445e"
+  ],
+  "unitTitles": [
+   "419a–420e",
+   "421a–425e",
+   "426a–430e",
+   "431a–435e",
+   "436a–440e",
+   "441a–445e"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlRepublic5",
+  "lang": "el",
+  "en": "Republic 5",
+  "native": "Πολιτεία",
+  "section": "plato-republic-grc",
+  "verses": [
+   9,
+   25,
+   25,
+   25,
+   25,
+   25,
+   21
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Republic 5",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Republic",
+  "chapterLabels": [
+   "449a–450e",
+   "451a–455e",
+   "456a–460e",
+   "461a–465e",
+   "466a–470e",
+   "471a–475e",
+   "476a–480a"
+  ],
+  "unitTitles": [
+   "449a–450e",
+   "451a–455e",
+   "456a–460e",
+   "461a–465e",
+   "466a–470e",
+   "471a–475e",
+   "476a–480a"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlRepublic6",
+  "lang": "el",
+  "en": "Republic 6",
+  "native": "Πολιτεία",
+  "section": "plato-republic-grc",
+  "verses": [
+   9,
+   25,
+   25,
+   25,
+   25,
+   25,
+   5
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Republic 6",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Republic",
+  "chapterLabels": [
+   "484a–485e",
+   "486a–490e",
+   "491a–495e",
+   "496a–500e",
+   "501a–505e",
+   "506a–510e",
+   "511a–511e"
+  ],
+  "unitTitles": [
+   "484a–485e",
+   "486a–490e",
+   "491a–495e",
+   "496a–500e",
+   "501a–505e",
+   "506a–510e",
+   "511a–511e"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlRepublic7",
+  "lang": "el",
+  "en": "Republic 7",
+  "native": "Πολιτεία",
+  "section": "plato-republic-grc",
+  "verses": [
+   8,
+   25,
+   25,
+   25,
+   25,
+   25,
+   2
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Republic 7",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Republic",
+  "chapterLabels": [
+   "514a–515e",
+   "516a–520e",
+   "521a–525e",
+   "526a–530e",
+   "531a–535e",
+   "536a–540e",
+   "541a–541b"
+  ],
+  "unitTitles": [
+   "514a–515e",
+   "516a–520e",
+   "521a–525e",
+   "526a–530e",
+   "531a–535e",
+   "536a–540e",
+   "541a–541b"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlRepublic8",
+  "lang": "el",
+  "en": "Republic 8",
+  "native": "Πολιτεία",
+  "section": "plato-republic-grc",
+  "verses": [
+   14,
+   25,
+   25,
+   25,
+   25,
+   18
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Republic 8",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Republic",
+  "chapterLabels": [
+   "543a–545e",
+   "546a–550e",
+   "551a–555e",
+   "556a–560e",
+   "561a–565e",
+   "566a–569c"
+  ],
+  "unitTitles": [
+   "543a–545e",
+   "546a–550e",
+   "551a–555e",
+   "556a–560e",
+   "561a–565e",
+   "566a–569c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlRepublic9",
+  "lang": "el",
+  "en": "Republic 9",
+  "native": "Πολιτεία",
+  "section": "plato-republic-grc",
+  "verses": [
+   25,
+   25,
+   25,
+   25,
+   7
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Republic 9",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Republic",
+  "chapterLabels": [
+   "571a–575e",
+   "576a–580e",
+   "581a–585e",
+   "586a–590e",
+   "591a–592b"
+  ],
+  "unitTitles": [
+   "571a–575e",
+   "576a–580e",
+   "581a–585e",
+   "586a–590e",
+   "591a–592b"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlRepublic10",
+  "lang": "el",
+  "en": "Republic 10",
+  "native": "Πολιτεία",
+  "section": "plato-republic-grc",
+  "verses": [
+   3,
+   25,
+   25,
+   25,
+   25,
+   25,
+   4
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Republic 10",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Republic",
+  "chapterLabels": [
+   "595a–595c",
+   "596a–600e",
+   "601a–605e",
+   "606a–610e",
+   "611a–615e",
+   "616a–620e",
+   "621a–621d"
+  ],
+  "unitTitles": [
+   "595a–595c",
+   "596a–600e",
+   "601a–605e",
+   "606a–610e",
+   "611a–615e",
+   "616a–620e",
+   "621a–621d"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLaws1",
+  "lang": "el",
+  "en": "Laws 1",
+  "native": "Νόμοι",
+  "section": "plato-laws-grc",
+  "verses": [
+   7,
+   25,
+   25,
+   25,
+   25,
+   22
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laws 1",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Laws",
+  "chapterLabels": [
+   "624a–625e",
+   "626a–630e",
+   "631a–635e",
+   "636a–640e",
+   "641a–645e",
+   "646a–650b"
+  ],
+  "unitTitles": [
+   "624a–625e",
+   "626a–630e",
+   "631a–635e",
+   "636a–640e",
+   "641a–645e",
+   "646a–650b"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLaws2",
+  "lang": "el",
+  "en": "Laws 2",
+  "native": "Νόμοι",
+  "section": "plato-laws-grc",
+  "verses": [
+   17,
+   25,
+   25,
+   25,
+   18
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laws 2",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Laws",
+  "chapterLabels": [
+   "652a–655e",
+   "656a–660e",
+   "661a–665e",
+   "666a–670e",
+   "671a–674c"
+  ],
+  "unitTitles": [
+   "652a–655e",
+   "656a–660e",
+   "661a–665e",
+   "666a–670e",
+   "671a–674c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLaws3",
+  "lang": "el",
+  "en": "Laws 3",
+  "native": "Νόμοι",
+  "section": "plato-laws-grc",
+  "verses": [
+   23,
+   25,
+   25,
+   25,
+   25,
+   10
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laws 3",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Laws",
+  "chapterLabels": [
+   "676a–680e",
+   "681a–685e",
+   "686a–690e",
+   "691a–695e",
+   "696a–700e",
+   "701a–702e"
+  ],
+  "unitTitles": [
+   "676a–680e",
+   "681a–685e",
+   "686a–690e",
+   "691a–695e",
+   "696a–700e",
+   "701a–702e"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLaws4",
+  "lang": "el",
+  "en": "Laws 4",
+  "native": "Νόμοι",
+  "section": "plato-laws-grc",
+  "verses": [
+   9,
+   25,
+   25,
+   25,
+   17
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laws 4",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Laws",
+  "chapterLabels": [
+   "704a–705e",
+   "706a–710e",
+   "711a–715e",
+   "716a–720e",
+   "721a–724b"
+  ],
+  "unitTitles": [
+   "704a–705e",
+   "706a–710e",
+   "711a–715e",
+   "716a–720e",
+   "721a–724b"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLaws5",
+  "lang": "el",
+  "en": "Laws 5",
+  "native": "Νόμοι",
+  "section": "plato-laws-grc",
+  "verses": [
+   21,
+   25,
+   25,
+   25,
+   10
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laws 5",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Laws",
+  "chapterLabels": [
+   "726a–730e",
+   "731a–735e",
+   "736a–740e",
+   "741a–745e",
+   "746a–747e"
+  ],
+  "unitTitles": [
+   "726a–730e",
+   "731a–735e",
+   "736a–740e",
+   "741a–745e",
+   "746a–747e"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLaws6",
+  "lang": "el",
+  "en": "Laws 6",
+  "native": "Νόμοι",
+  "section": "plato-laws-grc",
+  "verses": [
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   22
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laws 6",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Laws",
+  "chapterLabels": [
+   "751a–755e",
+   "756a–760e",
+   "761a–765e",
+   "766a–770e",
+   "771a–775e",
+   "776a–780e",
+   "781a–785b"
+  ],
+  "unitTitles": [
+   "751a–755e",
+   "756a–760e",
+   "761a–765e",
+   "766a–770e",
+   "771a–775e",
+   "776a–780e",
+   "781a–785b"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLaws7",
+  "lang": "el",
+  "en": "Laws 7",
+  "native": "Νόμοι",
+  "section": "plato-laws-grc",
+  "verses": [
+   14,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   16
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laws 7",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Laws",
+  "chapterLabels": [
+   "788a–790e",
+   "791a–795e",
+   "796a–800e",
+   "801a–805e",
+   "806a–810e",
+   "811a–815e",
+   "816a–820e",
+   "821a–824a"
+  ],
+  "unitTitles": [
+   "788a–790e",
+   "791a–795e",
+   "796a–800e",
+   "801a–805e",
+   "806a–810e",
+   "811a–815e",
+   "816a–820e",
+   "821a–824a"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLaws8",
+  "lang": "el",
+  "en": "Laws 8",
+  "native": "Νόμοι",
+  "section": "plato-laws-grc",
+  "verses": [
+   14,
+   25,
+   25,
+   25,
+   24
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laws 8",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Laws",
+  "chapterLabels": [
+   "828a–830e",
+   "831a–835e",
+   "836a–840e",
+   "841a–845e",
+   "846a–850d"
+  ],
+  "unitTitles": [
+   "828a–830e",
+   "831a–835e",
+   "836a–840e",
+   "841a–845e",
+   "846a–850d"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLaws9",
+  "lang": "el",
+  "en": "Laws 9",
+  "native": "Νόμοι",
+  "section": "plato-laws-grc",
+  "verses": [
+   14,
+   25,
+   25,
+   25,
+   25,
+   25,
+   8
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laws 9",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Laws",
+  "chapterLabels": [
+   "853a–855e",
+   "856a–860e",
+   "861a–865e",
+   "866a–870e",
+   "871a–875e",
+   "876a–880e",
+   "881a–882c"
+  ],
+  "unitTitles": [
+   "853a–855e",
+   "856a–860e",
+   "861a–865e",
+   "866a–870e",
+   "871a–875e",
+   "876a–880e",
+   "881a–882c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLaws10",
+  "lang": "el",
+  "en": "Laws 10",
+  "native": "Νόμοι",
+  "section": "plato-laws-grc",
+  "verses": [
+   6,
+   25,
+   25,
+   25,
+   25,
+   24
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laws 10",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Laws",
+  "chapterLabels": [
+   "884a–885e",
+   "886a–890e",
+   "891a–895e",
+   "896a–900e",
+   "901a–905e",
+   "906a–910d"
+  ],
+  "unitTitles": [
+   "884a–885e",
+   "886a–890e",
+   "891a–895e",
+   "896a–900e",
+   "901a–905e",
+   "906a–910d"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLaws11",
+  "lang": "el",
+  "en": "Laws 11",
+  "native": "Νόμοι",
+  "section": "plato-laws-grc",
+  "verses": [
+   14,
+   25,
+   25,
+   25,
+   25,
+   13
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laws 11",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Laws",
+  "chapterLabels": [
+   "913a–915e",
+   "916a–920e",
+   "921a–925e",
+   "926a–930e",
+   "931a–935e",
+   "936a–938c"
+  ],
+  "unitTitles": [
+   "913a–915e",
+   "916a–920e",
+   "921a–925e",
+   "926a–930e",
+   "931a–935e",
+   "936a–938c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLaws12",
+  "lang": "el",
+  "en": "Laws 12",
+  "native": "Νόμοι",
+  "section": "plato-laws-grc",
+  "verses": [
+   24,
+   25,
+   25,
+   25,
+   25,
+   19
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Laws 12",
+  "referenceSeparator": ", ",
+  "verseSeparator": " ",
+  "citeLabel": "Laws",
+  "chapterLabels": [
+   "941a–945e",
+   "946a–950e",
+   "951a–955e",
+   "956a–960e",
+   "961a–965e",
+   "966a–969d"
+  ],
+  "unitTitles": [
+   "941a–945e",
+   "946a–950e",
+   "951a–955e",
+   "956a–960e",
+   "961a–965e",
+   "966a–969d"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlEpinomis",
+  "lang": "el",
+  "en": "Epinomis",
+  "native": "Ἐπινομίς",
+  "section": "plato-epinomis-grc",
+  "verses": [
+   14,
+   25,
+   25,
+   25,
+   10
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Epinomis",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Epinomis",
+  "chapterLabels": [
+   "973a–975e",
+   "976a–980e",
+   "981a–985e",
+   "986a–990e",
+   "991a–992e"
+  ],
+  "unitTitles": [
+   "973a–975e",
+   "976a–980e",
+   "981a–985e",
+   "986a–990e",
+   "991a–992e"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlTimaeus",
+  "lang": "el",
+  "en": "Timaeus",
+  "native": "Τίμαιος",
+  "section": "plato-timaeus-grc",
+  "verses": [
+   19,
+   25,
+   21,
+   17,
+   25,
+   25,
+   25,
+   25,
+   25,
+   24,
+   25,
+   25,
+   25,
+   25,
+   25,
+   8
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Timaeus",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Timaeus",
+  "chapterLabels": [
+   "17a–20e",
+   "21a–25e",
+   "26a–30d",
+   "31a–35c",
+   "36a–40e",
+   "41a–45e",
+   "46a–50e",
+   "51a–55e",
+   "56a–60e",
+   "61a–65e",
+   "66a–70e",
+   "71a–75e",
+   "76a–80e",
+   "81a–85e",
+   "86a–90e",
+   "91a–92c"
+  ],
+  "unitTitles": [
+   "17a–20e",
+   "21a–25e",
+   "26a–30d",
+   "31a–35c",
+   "36a–40e",
+   "41a–45e",
+   "46a–50e",
+   "51a–55e",
+   "56a–60e",
+   "61a–65e",
+   "66a–70e",
+   "71a–75e",
+   "76a–80e",
+   "81a–85e",
+   "86a–90e",
+   "91a–92c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlCritias",
+  "lang": "el",
+  "en": "Critias",
+  "native": "Κριτίας",
+  "section": "plato-critias-grc",
+  "verses": [
+   23,
+   25,
+   25,
+   3
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Critias",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Critias",
+  "chapterLabels": [
+   "106a–110e",
+   "111a–115e",
+   "116a–120e",
+   "121a–121c"
+  ],
+  "unitTitles": [
+   "106a–110e",
+   "111a–115e",
+   "116a–120e",
+   "121a–121c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlParmenides",
+  "lang": "el",
+  "en": "Parmenides",
+  "native": "Παρμενίδης",
+  "section": "plato-parmenides-grc",
+  "verses": [
+   23,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   3
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Parmenides",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Parmenides",
+  "chapterLabels": [
+   "126a–130e",
+   "131a–135e",
+   "136a–140e",
+   "141a–145e",
+   "146a–150e",
+   "151a–155e",
+   "156a–160e",
+   "161a–165e",
+   "166a–166c"
+  ],
+  "unitTitles": [
+   "126a–130e",
+   "131a–135e",
+   "136a–140e",
+   "141a–145e",
+   "146a–150e",
+   "151a–155e",
+   "156a–160e",
+   "161a–165e",
+   "166a–166c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlSymposium",
+  "lang": "el",
+  "en": "Symposium",
+  "native": "Συμπόσιον",
+  "section": "plato-symposium-grc",
+  "verses": [
+   18,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   14
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Symposium",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Symposium",
+  "chapterLabels": [
+   "172a–175e",
+   "176a–180e",
+   "181a–185e",
+   "186a–190e",
+   "191a–195e",
+   "196a–200e",
+   "201a–205e",
+   "206a–210e",
+   "211a–215e",
+   "216a–220e",
+   "221a–223d"
+  ],
+  "unitTitles": [
+   "172a–175e",
+   "176a–180e",
+   "181a–185e",
+   "186a–190e",
+   "191a–195e",
+   "196a–200e",
+   "201a–205e",
+   "206a–210e",
+   "211a–215e",
+   "216a–220e",
+   "221a–223d"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlPhaedrus",
+  "lang": "el",
+  "en": "Phaedrus",
+  "native": "Φαῖδρος",
+  "section": "plato-phaedrus-grc",
+  "verses": [
+   19,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   24,
+   25,
+   18
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Phaedrus",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Phaedrus",
+  "chapterLabels": [
+   "227a–230e",
+   "231a–235e",
+   "236a–240e",
+   "241a–245e",
+   "246a–250e",
+   "251a–255e",
+   "256a–260e",
+   "261a–265e",
+   "266a–270e",
+   "271a–275e",
+   "276a–279c"
+  ],
+  "unitTitles": [
+   "227a–230e",
+   "231a–235e",
+   "236a–240e",
+   "241a–245e",
+   "246a–250e",
+   "251a–255e",
+   "256a–260e",
+   "261a–265e",
+   "266a–270e",
+   "271a–275e",
+   "276a–279c"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlGreaterHippias",
+  "lang": "el",
+  "en": "Greater Hippias",
+  "native": "Ἱππίας μείζων",
+  "section": "plato-greater-hippias-grc",
+  "verses": [
+   24,
+   25,
+   25,
+   25,
+   20
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Greater Hippias",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Greater Hippias",
+  "chapterLabels": [
+   "281a–285e",
+   "286a–290e",
+   "291a–295e",
+   "296a–300e",
+   "301a–304e"
+  ],
+  "unitTitles": [
+   "281a–285e",
+   "286a–290e",
+   "291a–295e",
+   "296a–300e",
+   "301a–304e"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlLetters",
+  "lang": "el",
+  "en": "Letters",
+  "native": "Ἐπιστολαί",
+  "section": "plato-letters-grc",
+  "verses": [
+   6,
+   25,
+   25,
+   8,
+   6,
+   7,
+   142,
+   28,
+   4,
+   1,
+   5,
+   3,
+   20
+  ],
+  "unitLabel": "Letter",
+  "referenceLabel": "Letters",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Letters",
+  "chapterLabels": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
+  ],
+  "unitTitles": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ },
+ {
+  "id": "PlCleitophon",
+  "lang": "el",
+  "en": "Cleitophon",
+  "native": "Κλειτοφῶν",
+  "section": "plato-cleitophon-grc",
+  "verses": [
+   21
+  ],
+  "unitLabel": "Lines",
+  "referenceLabel": "Cleitophon",
+  "referenceSeparator": " ",
+  "verseSeparator": " ",
+  "citeLabel": "Cleitophon",
+  "chapterLabels": [
+   "406a–410e"
+  ],
+  "unitTitles": [
+   "406a–410e"
+  ],
+  "readAs": "Read as Attic prose; words are looked up under Attic Greek (el-att)."
+ }
+]

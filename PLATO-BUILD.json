@@ -1,0 +1,459 @@
+{
+ "readerSource": {
+  "repository": "Rookie2401/go-v0",
+  "commit": "4dffb0aafbbc838f940a81773ce9f8b90d73dc22",
+  "path": "packages/plato",
+  "branch": "orthotext/plato-rc",
+  "spec": "orthotext/release/plato-rc/overlay/readers/specs/plato.json"
+ },
+ "readerId": "plato",
+ "build": {
+  "id": "9dcf368530e7",
+  "dataId": "7e89f320e4da",
+  "command": "vite build -c packages/plato/vite.config.ts --mode standalone",
+  "base": "./",
+  "serviceUrl": "https://go-v0.onrender.com",
+  "referenceAssetBase": "https://huggingface.co/datasets/GoLearn/language-store/resolve/24b7b982479578277329eb103245a65c08ff2794/"
+ },
+ "greekWordStore": {
+  "base": "https://huggingface.co/datasets/GoLearn/language-store/resolve/260e5c61ab17c8dd30837dc7ca9e5a2b09713c8b/",
+  "set": "lexicon/el/word",
+  "manifestSha256": "63f2ac0d6fd9be3abea0c449522916a962b9e324d438f8b2e846c209337a0fb5",
+  "scope": "the tap tables of this reader read lexicon/el/word/ from this revision; every other request uses build.referenceAssetBase"
+ },
+ "corpus": {
+  "works": 36,
+  "books": 56,
+  "chapters": 393,
+  "units": 8559,
+  "characters": 3410498,
+  "approvedCorrections": 3
+ },
+ "works": [
+  {
+   "id": "plato-euthyphro-grc",
+   "units": 70,
+   "unitsSha256": "991b791ba78b69c2c1c8e7cc008fadbf13e0b8b272bfb38c56e15c4760963614",
+   "witness": [
+    "18d27747f0ea8c3a43bd6862710db05cb3dbf1e17d8f8f2bda23ee715cf324bd"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-apology-grc",
+   "units": 125,
+   "unitsSha256": "2b64404ff327c55d0bf36df0e93915317ec3964b638c5ff4036eff2da516c289",
+   "witness": [
+    "2e8f6272407d286443970dc9b9ec469c9fc5a0746f0a28bc61c2fd5e1dd6eb67"
+   ],
+   "corrections": [
+    "pc-207",
+    "pc-206"
+   ]
+  },
+  {
+   "id": "plato-crito-grc",
+   "units": 59,
+   "unitsSha256": "11db120faefe016aab1c9ce6f52940840fdf922ce62b9fb2567c5b2aa05b04a1",
+   "witness": [
+    "679b31d5edfdce602d5613a0a17c72b105ebdd5737d3b2003f6ed08ea8f9b3ac"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-phaedo-grc",
+   "units": 303,
+   "unitsSha256": "6a69a72574ae641254c7c30133781fab1fbb1e28191a9f8214cdf478c210ce02",
+   "witness": [
+    "784cdbdb9ecc6cc3003162530d7f7ac183ecc493b110566fbabf67f74d44274e"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-theages-grc",
+   "units": 50,
+   "unitsSha256": "1ea9805b03de17bcee2147baa647dc9812776d96b1c0f80ac961bbd4b22b7503",
+   "witness": [
+    "0b52bbca7fd5979dd36c906a121ad8d72ecc64031d3d875152b33cef7128ab88"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-lovers-grc",
+   "units": 35,
+   "unitsSha256": "9355943c8fcd1dadc9e9422ead13b9d671538c7ecbe2f57da482f3cc99b34787",
+   "witness": [
+    "7349d579b3fe3e53e8c3167725ad01937139c6b6d4bee7af97777a70ba734100"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-theaetetus-grc",
+   "units": 343,
+   "unitsSha256": "d81effe243b546befbdf32d0d701356f54b2707f4789f923327cfafee0a1da82",
+   "witness": [
+    "eb7ed432eca34c7ef2ef5aa79ac5ec35bdff329a3ef01e0709fcd152f1e4104a"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-sophist-grc",
+   "units": 262,
+   "unitsSha256": "b41eb9b4c95ef1bef5592dace40c8a4738953971133f344d856e20b98d5bd745",
+   "witness": [
+    "e19e01365f3b9f12e956eebd25823f0c82a0b15f50b3ee2b475fd8a5092c0b75"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-euthydemus-grc",
+   "units": 182,
+   "unitsSha256": "e5b3f123c6e260a6555a4dcaf02fda7b6db8023f239a0eac149e1d679fa2ca3e",
+   "witness": [
+    "67f21ff651012c19247910fa924e47b1ae924232a619dcc7cab245de352cef19"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-protagoras-grc",
+   "units": 265,
+   "unitsSha256": "d55cdd8034484dda071194731922f70f8d8bb112e064b7e0c7b6527304dbaee9",
+   "witness": [
+    "8a4fccb72c57f16423d113b9d4bad7b0ce196fb9690292979f5d6467bb742aee"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-lesser-hippias-grc",
+   "units": 67,
+   "unitsSha256": "9db8715125fc59c54fb66fb4e40fda3b55f07e8033cb3743639cb05fcf3b207b",
+   "witness": [
+    "1ec067bd3a77a7c4088ae2b37fe16b5be749c29e8880a92ab5f966db9a8c41d0"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-cratylus-grc",
+   "units": 286,
+   "unitsSha256": "11df32941eec3a0268c041244188534f35f545c8ab1ebdd837f27c7ab142c6d1",
+   "witness": [
+    "b6858b1f332e68c93fc022add129acccf5b8352ba39b5db4328a44fa96dc351b"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-gorgias-grc",
+   "units": 404,
+   "unitsSha256": "77f50a314cbf27e06978681626d70fde1b783991d929cb82ba65ca25fe893b97",
+   "witness": [
+    "b8fb2d48d899134821a3d16f13519b18c68bfd6277aed8490008faff65404e2c"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-ion-grc",
+   "units": 61,
+   "unitsSha256": "6d1594b0c12bde9884f23401a72a6b32f193625798d38c8e2d621a661cd66a12",
+   "witness": [
+    "f724ea0c5340b0a88d3d7380cf4aa9faf85c176401742183a17a57a8ea660ed9"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-philebus-grc",
+   "units": 282,
+   "unitsSha256": "50ac03a3129b7ac980d355f0b09336c0045aaf112f56aa0cc0b49fb932089e8b",
+   "witness": [
+    "dc883beef5113dc0b53804d5f186a5267bdcb63e44c364b042b2f919957b14bf"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-meno-grc",
+   "units": 151,
+   "unitsSha256": "c80c0376b39fb477581791f0e383ae7ff5d1420a588902f05d12e14b397393f3",
+   "witness": [
+    "3e4e91a8fd65d0b407d3e9c9dc62861b733f23f1aabb4c5fbba74f8ea74fc536"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-alcibiades-1-grc",
+   "units": 162,
+   "unitsSha256": "07397c5736f2dfc664307c515a40b4ddc071275e92ffd400cefd064d0d0cf407",
+   "witness": [
+    "b1c58a2e05215d8ef91a8f47d3b36ba64d42d2194c25e824c28503a3c4fec15d"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-alcibiades-2-grc",
+   "units": 67,
+   "unitsSha256": "84f1bb596ed8cb9f665d18e509bf714fc4746a063a058afde5fd11fc5afdf5c1",
+   "witness": [
+    "9250629e455d0f8d15a67f98d3a4b1a26e6b65033524c6ba6c044bfbbd5e7d4a"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-charmides-grc",
+   "units": 118,
+   "unitsSha256": "da1ad9c3bb7221d60863653bd29e35a3bb324eabd1943b4bd39ad96549e41a80",
+   "witness": [
+    "3dd8ad82d7952e5cf2c5ab0bb705d59ab6d7443c5ea072744212a280e08cc09d"
+   ],
+   "corrections": [
+    "pc-plato-charmides-163c"
+   ]
+  },
+  {
+   "id": "plato-laches-grc",
+   "units": 115,
+   "unitsSha256": "64157cb34d485a0e7392fb286420f4c3ae4c2b6fc8104776f9e080988b94fc2f",
+   "witness": [
+    "674bc6425d86ccb03fdbb632aa96728b23eaad77341b72787c57ada6ff1dc234"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-lysis-grc",
+   "units": 99,
+   "unitsSha256": "c4313b0dea731162bd5e9f5a43182fce6925dcbf554581a897146a147952353f",
+   "witness": [
+    "7f3ecad7b362e9fea8c97928a4a923a41d5e6982f0e3e2fca267e4f3c30624d9"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-hipparchus-grc",
+   "units": 37,
+   "unitsSha256": "d9099ad5b3a1f8a4dd0808ec02e1cd41c206fa5d357259934148fb3a1c4edb4f",
+   "witness": [
+    "23dc268c0bdd41c68f632bb94c07c65096e29411a3e2be335e4a9c8a9a070eb7"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-menexenus-grc",
+   "units": 78,
+   "unitsSha256": "f68bd7d876753c1445b9b646b40a78aad08314fbb176d20ad474edbd3ab33b18",
+   "witness": [
+    "c3462af34af2b63845f908142a2f1cd91b9a32d3ffa3d8130f1d5a461c3cb7da"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-statesman-grc",
+   "units": 272,
+   "unitsSha256": "44b1419bd81d5077ff163dc4f1cd74acb7f603f1dae8cd41d60fc8c5bb35c64e",
+   "witness": [
+    "1f4da9d5b0e2c2318bb0214cb4c8ec301368a51547534805be82764e657ac1c8"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-minos-grc",
+   "units": 42,
+   "unitsSha256": "7d2c241d949003455283db8a7986d492966ae8bfbd7abb602fe9dcdba6f1e58e",
+   "witness": [
+    "b649f2516cc62c80b8d1c8da6c4dc411f45b0e0408782d7891a7fc7f334c745d"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-republic-grc",
+   "units": 1355,
+   "unitsSha256": "75708be2575c4bb12dd6199b6c3c5ef518a3f532e19968eec761b9e84d00db09",
+   "witness": [
+    "90e24f89d9636f745409bf4bce825892a72549089ee8922f35393468c358f1af"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-laws-grc",
+   "units": 1591,
+   "unitsSha256": "0a7c0644160b8c845ba3003d66eefa1237068fe38be4034f9f06f2d758ef1f83",
+   "witness": [
+    "ba984558a04d286eca419b41fd1e09baf1bae73f299f8ce533750f2129051dc1"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-epinomis-grc",
+   "units": 99,
+   "unitsSha256": "bcf3bab89058ade698560701bb5e78ee5b1a5cd0c19742d0e8c1ded62f3ffea2",
+   "witness": [
+    "3d28a302b056370c3397a9cbdc0f1d896621d63774beff2c6388ff449f55616f"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-timaeus-grc",
+   "units": 364,
+   "unitsSha256": "6b67720bb404db746da7d5eabca129822c628236bd47e7b334f1a158d89dc327",
+   "witness": [
+    "e0c4cb6d7409e89e199e19f49f39741ceb1b77d05144855a7004c535fe3803b2"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-critias-grc",
+   "units": 76,
+   "unitsSha256": "8b6bf7371e2d949cc5aff8f78f99cfed35fd408d89edae496a0d2b93de955f5a",
+   "witness": [
+    "1ec036ea314f614d2c646e708e9aafbc915fd67cc51be3fb127abf18fc44c49a"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-parmenides-grc",
+   "units": 201,
+   "unitsSha256": "7cabd2c51f503244680bd635eb10dc3c6d3b1a5744d1539c4f7ab7c9852f8176",
+   "witness": [
+    "aaaccc242bd7de2837187204a12cbce04e211f7c02e4bacfe57ae3eca00ee56f"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-symposium-grc",
+   "units": 257,
+   "unitsSha256": "1214100b5af8279966963dda7408c0ec5927f2701e6558f207e9b862890b26d2",
+   "witness": [
+    "ebd781204d62f178d9f52f0c3a8963405988a14ab9a67c4a6f226aebfca58fcf"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-phaedrus-grc",
+   "units": 261,
+   "unitsSha256": "90bb57431a4b75115b66b1478ad41af65fc179dd70edae997b4fba9060ae77af",
+   "witness": [
+    "a52419221ff5de00680924bf34fdac9591e52f8c10ea2fb6c57cbf3274f0bb26"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-greater-hippias-grc",
+   "units": 119,
+   "unitsSha256": "82d97a75979597b402c25207535074c4dbc2d73be4d7ef519391c516693df384",
+   "witness": [
+    "c23665a372cd6a863438ed4fa8dc38f7219317996671c05b2b66fb6de0bcae85"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-letters-grc",
+   "units": 280,
+   "unitsSha256": "f7d52d8bc82e7af7e8699083307f8a987d8193b8b92d1dceff8a57ad9ce59395",
+   "witness": [
+    "b4c59235d3705c83ab25884bf52eca92afb1b8d951dbf9ed72ddc7e12c29371a"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "plato-cleitophon-grc",
+   "units": 21,
+   "unitsSha256": "e21d00b53ffe4ab1fa05973293dc47351a585f3ba716bde0dc597019cb137186",
+   "witness": [
+    "5660346cff4afa07917b5939afb5a8537dcb7de5f31f53bb488a93b991a11054"
+   ],
+   "corrections": []
+  }
+ ],
+ "hashes": {
+  "spec": "bdc03b7f9f7e3faf182322558454dce8fa96879b47a940b8e9f04ec73d3ca85b",
+  "manifest": "5474bbeadde05ffdcbf98c6a9b54654d2847eb34a94fecf4d3df829f50dfd689",
+  "pins": "892b35e8c03c3ba5aeb96ff935bc3bdd031c14977495603ff508459f4b283603",
+  "languageStorePin": "61d115153a10e40c10dcac30f8936522ec0fbf0d6307d81ede8259f8a5ffc919"
+ },
+ "files": {
+  ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "README.md": "8abfaaa5d17ed122828ffda795b7be12dab1aeb613a78553e829e8d1d7fd9aeb",
+  "assets/index-Dxv9bYD9.css": "eba92da50938418a216290fcf827111938ecd12049f2f5b5f41ca5024a862b6d",
+  "assets/index-z75Dl2WQ.js": "21022ff572d87c809af27862f785f8454124da20c1cc96e708dd44754bcdecfb",
+  "config.json": "12e3ea610e89befb344707958ecd8a63edcc471783a19f0edbc1164e18e6e1fc",
+  "data/LICENSE.md": "074f1e7416243601643625b0681325d06bf186650edf594f69dc75cd8e188fb6",
+  "data/SOURCES.json": "418683fcda77dbff291f1891e0d1b0cf86bdfc00bafe761b90221f019d326506",
+  "data/canon.json": "bf9aa06f674704e05f72af22d4cc425b019bcefee3ec07828ebd2afa3440fa78",
+  "data/el/PlAlcibiades1.json": "13f091d8786da04ddfc2d05e9539a960d9dda39f286b4098785c268f7d23100b",
+  "data/el/PlAlcibiades2.json": "1618b9fb24395b2e712137cadac546c56f09ce13bbaafcfacc25786458aa4981",
+  "data/el/PlApology.json": "53bad9dc384ef83ff0a46746cd8558456f8911934bb186602e58f7daaaa445e8",
+  "data/el/PlCharmides.json": "61e23a0194419e6aa14f7f4edb2466bf19543ab8e5c2d933dcb2634b681424a2",
+  "data/el/PlCleitophon.json": "8e3e873cbab9d47d0ecc1607365c851f3d46a7953a345d67c87a3182d8b0cb4a",
+  "data/el/PlCratylus.json": "a799d358ef5bc94067406f82eb785a37bb5ee440a6a0ca25fbe8a65bd389f02f",
+  "data/el/PlCritias.json": "a5482f9bd40522c5a84e9365faa8fc8c206443bc25b0069291081b80d34e10f9",
+  "data/el/PlCrito.json": "2cd068ad413f253b90fd544b09400f804af1153d4b7bc2c139b4c554d854be69",
+  "data/el/PlEpinomis.json": "faa7d3223612d90ecf21db0da5e67e0d7430320b8337ce20b883d874b1cba819",
+  "data/el/PlEuthydemus.json": "793d22cdb7e386c9e54c6290f6b9d6ca5c75fbe27fb5323ea6771a6384353c03",
+  "data/el/PlEuthyphro.json": "642958ea6a7c3b1bcec97f47931762403dc79af6b2ef052e7e388c86059b69de",
+  "data/el/PlGorgias.json": "67cd04577adcb6f5474c639e08ddceb06b26f72f97247f81b29cff070a022659",
+  "data/el/PlGreaterHippias.json": "4ae5a92912bd07a22656984ec182ad1ae7e3fa7daf9ad0f9bbc7370c773b1f79",
+  "data/el/PlHipparchus.json": "0d731a1d410c5d533d94bec914ff1033ce81d1099af76eefc4b51b5347715d74",
+  "data/el/PlIon.json": "b814564df07e13962103fc07da9bcadea82d88d58324c234aa79377c5393d729",
+  "data/el/PlLaches.json": "a30361fc6dfb199b2adb81b9c7934b8a0eb286a8e23f433defaad71e1c6d1983",
+  "data/el/PlLaws1.json": "09792666ee95750b118fd3b3877e8830967f23a5670df3b2a15e365eeaf1d16b",
+  "data/el/PlLaws10.json": "d9e4d363cc95768a1c2f43b78a1bb1679209870f6af76f875544c54ffe555f5b",
+  "data/el/PlLaws11.json": "ecaa9c275f739f09252abb67a9e86d65b6f0251c53e23ff06b6c478e570e4640",
+  "data/el/PlLaws12.json": "f1f8f575077be514fe3c7f3519bd576ee808c6400235b994862cb5de2cac6445",
+  "data/el/PlLaws2.json": "3c48641e23c9fa41c49b03faf47db8ca84f4759ad1a3ce66083ca30af5080927",
+  "data/el/PlLaws3.json": "0f5319825dcae732809cea0af5513bd25f1c81d485d187ef40fcdfc48c27c18b",
+  "data/el/PlLaws4.json": "f5ebd7aaf2d6f53b039762c10e435471d51b1e8565850f000a351e3459a3174c",
+  "data/el/PlLaws5.json": "00eee6ec833b99051ad349442ed556c37a3a0ac08017c9f51dbbadb98715eb5b",
+  "data/el/PlLaws6.json": "f4c8b0880eb89694625a9f3770c722aff1cdd5f25928dac830237f8d48c902a0",
+  "data/el/PlLaws7.json": "7db199b8cb18d0a6452d6ec7dbb5d4ba8f827bc4b73e8a693a23316215669aa4",
+  "data/el/PlLaws8.json": "82362f1aea65ff2e33cdcf1e09385df3db60e854e4633f24bd4862d71d90e875",
+  "data/el/PlLaws9.json": "7d5e555522252f432bf27c6184109497bc5d6dcf1f4e2194d5eb1b42e8250500",
+  "data/el/PlLesserHippias.json": "e6e9f74535534bb0ef393232188b13bab5eae4c3e201308f33dc526dc9040028",
+  "data/el/PlLetters.json": "ba7da59b587e49eae34d792dde6339e4009597ff4f6e5cbe1860581916965b85",
+  "data/el/PlLovers.json": "3b17be46be9406a933c750d95c4a14e4ae5a701da83513e65724257d02de0ffe",
+  "data/el/PlLysis.json": "a5479a82cf7adcd85b268dbf510ade30d82e38b8b2324b5b9f38fe9a0f2bee05",
+  "data/el/PlMenexenus.json": "e594bddfe3494da197cb85845d409a0aa69fec953243c7ba795c1f0c5c5ef29f",
+  "data/el/PlMeno.json": "5eec31585a0fae025302a646681a1ededaba8f54b93638914d9e270f994a7549",
+  "data/el/PlMinos.json": "cb8ab7c109ac86c080e76006e05b89196b36df81e830c04d444f4f3a28a6aaeb",
+  "data/el/PlParmenides.json": "8872ccd0baef420a0e187f6bb289affca63e3ccfcde5dc9cb571699b78295f6c",
+  "data/el/PlPhaedo.json": "e07711ece35def33840a90f7b27c258f5f60926b9715766f902873d223203728",
+  "data/el/PlPhaedrus.json": "fbebaa29d7477c85119ac52b66b72ec546cfbfe50c74e58dd4d031ef0c94b2eb",
+  "data/el/PlPhilebus.json": "0153a3bd557d3a9093e2ae7996e6f49fc38d2bfc1900a297479fa35ba05cb581",
+  "data/el/PlProtagoras.json": "3c47f644a4664505566514677307c691d7da8eccd6d6e7fb210d382730571bdc",
+  "data/el/PlRepublic1.json": "c788af883c4026e162110a09981b25e233ee39f784956d9ebdb1a102aed4fa2c",
+  "data/el/PlRepublic10.json": "e91b4f674ef1a378b561170cf48bb532f945d677b9b3032267e7e18fce3b531b",
+  "data/el/PlRepublic2.json": "f4758851037d80beb0197f3f3a6288237b4a2690766a4803d303923f35802e39",
+  "data/el/PlRepublic3.json": "9f08468898d4799a5e2dbd26766d2f7c2c73927e655345f8f429da7f27328fef",
+  "data/el/PlRepublic4.json": "a66dbdd31eac662cf2bd192fcb5531c7a115c5b7bb726ffe958fd81b19fd376e",
+  "data/el/PlRepublic5.json": "c8226f9c4eca430e13195074405d35954dcae58198405ebbca4c606f939e2129",
+  "data/el/PlRepublic6.json": "20d950e99adae348065431afbb7a69d632fedd89fcde93e4862254588e63e648",
+  "data/el/PlRepublic7.json": "600069398e7f909db607bff72a367b146ca615a668e358181a85ee9cdf0e4410",
+  "data/el/PlRepublic8.json": "b313fbd65e26a6d31990a8ba478536405abf8f839457e6ac1cb0f98de34fbbe6",
+  "data/el/PlRepublic9.json": "0982679ef7c14418e1e9262fd4eeb5e383cc34a2baf8013b60780402b4cb5c44",
+  "data/el/PlSophist.json": "dee93ca2a79d007d677795323b9efd14971e24c8a6218e32d734db5451483a38",
+  "data/el/PlStatesman.json": "a2f8b65847052d4451ed79fc282ac2884f360d9924ec48c708a116f5d555985b",
+  "data/el/PlSymposium.json": "fad31271c7622665b9cfc4837157522b58d6fc66d43d635aa2aa83e24b3d778a",
+  "data/el/PlTheaetetus.json": "20daab65f0f741e5425056c521e210c79740d6f17d719742e725725252b79df4",
+  "data/el/PlTheages.json": "1cc887f2484a4c0b1d4bfe9d78ae0069293ff1cbf6ef28731200c03b91ed9eb3",
+  "data/el/PlTimaeus.json": "32e871bb51cea07e66d5685262d9d320758920ccf8d999d6becc7aa021681de7",
+  "fonts/EB-Garamond-OFL.txt": "4526d9c2691049275a5377160ac2793524bcaf33d39018ef7bdb69567cce0834",
+  "fonts/FONTS.md": "02818b717b503f80c40339dfc635938cc980b44a7c6becf1a0e42f562bda74bf",
+  "fonts/eb-garamond-greek-400-italic.woff2": "9a9f37128dd79d5a77aa61c0c91b8ce9957bf202c35721b13430a157819f53e3",
+  "fonts/eb-garamond-greek-400-normal.woff2": "cf3c11d71feff9a83eb2b0f645d22fd0ee5106670f2952b9c8fafd437b8934ee",
+  "fonts/eb-garamond-greek-600-normal.woff2": "2642d012e0c9933984583a4b741fc77b79acd732ef14665a26ec2a02fcde5b1e",
+  "fonts/eb-garamond-greek-ext-400-italic.woff2": "0fbbfca37bdd1b4f99f7c38ad25918e25a620aabc4bbc13e78f9319cb0a5a718",
+  "fonts/eb-garamond-greek-ext-400-normal.woff2": "08fe7428844a6dc86f26bc5ca46df1d0ac405ee582afd8a90fe1002320256a7e",
+  "fonts/eb-garamond-greek-ext-600-normal.woff2": "413ce0ca152bdf6d31fff5f45ded52db9ca23bd3b07bcac01102da526ada9170",
+  "fonts/eb-garamond-latin-400-italic.woff2": "fc5851c4466e73bec048bb62d65f8abadf70d602816687e6d364214e35fa8abb",
+  "fonts/eb-garamond-latin-400-normal.woff2": "912929dba0faab5e151849ea5e988adba3080ad6d2bcc4dbff27aa427896498d",
+  "fonts/eb-garamond-latin-600-normal.woff2": "6a195b7e4f518d53813581f415d7956e02049dd2762b4b9a3af80d56b4257e28",
+  "fonts/frank-ruhl-libre-OFL.txt": "50c0eb4a3c52ee73ec0a4992bd5c26208bb8ec57f150af7a536b4bcaaae1a954",
+  "fonts/frank-ruhl-libre-hebrew-400-normal.woff2": "a285b14985fe4ea86dc9d7bbf6914f48b753cc95c87ee2da3d78e73a0086b7fe",
+  "fonts/frank-ruhl-libre-hebrew-500-normal.woff2": "4a453ca787a3817f86b9b89dfd9aba66b3180ec5fb900f125047d65832354530",
+  "icons/apple-touch-icon.png": "20841e3a18078ca6e5dc82bc18d7dbd86ab1ea8628d052f046d20337845117aa",
+  "icons/icon-192.png": "a45ed0aa9af59290502ba66097a033f3c52cbf2908fb0cfcc6144872ab79327c",
+  "icons/icon-512.png": "2eacc1635b983fae28bb6d1fd88406e26879b8f6446d0f47e875439f777fb988",
+  "icons/icon-maskable-512.png": "2eacc1635b983fae28bb6d1fd88406e26879b8f6446d0f47e875439f777fb988",
+  "icons/icon.svg": "ac290b28201b6d5f8c62d19956d72ba0f7e908bca0b0e95b7dd1372046b9add5",
+  "index.html": "76ae366eb002713ff396ede30d2dcaf5cc277e537d4c4d627e694797d1a8019f",
+  "manifest.webmanifest": "a5ff815a957fb60021750553d285ac65f0b5e46a738f54c1cb075c7ef901013a",
+  "provenance/CORRECTIONS.md": "c034662ceefbebb249ae5f3c8964c81783a03ebde062ee13a1c823acce952062",
+  "provenance/NOTICE.md": "6a93e394b666dc0d814b5eac5e7a94f7a441b71dc5c9749465666be51cf1d12f",
+  "sw.js": "fe2641b75267aa0fcce22c5e71910ff9bce3899987b3576b81e5962665f6c6d7"
+ }
+}
